@@ -8601,6 +8601,18 @@ var DAILY5_SENTENCES = [
   "zh": "我忙得不可开交，能晚点再说吗？",
   "scene": "职场",
   "tag": "职场"
+ },
+ {
+  "en": "The shipment's stuck at customs again.",
+  "zh": "货物又卡在海关了。",
+  "scene": "外贸物流",
+  "tag": "外贸物流"
+ },
+ {
+  "en": "I'm running low on milk at home.",
+  "zh": "我家牛奶快没了。",
+  "scene": "生活",
+  "tag": "生活"
  }
 ];
 var DAILY5_DIALOGUES = [
@@ -17368,6 +17380,26 @@ var DAILY5_PROMPTS = [
   "zh": "开会时你需要确认对方是否收到你昨天发的邮件附件。",
   "en": "Did you get the attachment I sent you yesterday?",
   "hint": "省略 that 的定语从句 I sent you yesterday 修饰 attachment；口语中常用 get 代替 receive。"
+ },
+ {
+  "zh": "同事问你这批订单能不能按时出货，你说有点悬。",
+  "en": "It's cutting it close, but we should make it.",
+  "hint": "cut it close 意为“时间卡得很紧”；make it 在此表示“赶得上、完成”。"
+ },
+ {
+  "zh": "留学生跟导师说论文还需要几天才能改完。",
+  "en": "I just need a couple more days to wrap it up.",
+  "hint": "a couple more + 名词表示“再多几个”；wrap up 是“收尾、完成”的口语表达。"
+ },
+ {
+  "zh": "开会时你想确认对方是否收到你之前发的报价单。",
+  "en": "Did you get a chance to look at the quote I sent?",
+  "hint": "get a chance to do 比直接问 Did you read 更委婉；quote 在外贸中指“报价单”。"
+ },
+ {
+  "zh": "货代告诉你船期延误，你需要向客户致歉并说明情况。",
+  "en": "I'm sorry for the delay—the vessel schedule got pushed back.",
+  "hint": "push back 表示“推迟”；破折号后用简单句说明原因，语气自然不生硬。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -19046,5 +19078,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "下班后做晚饭",
   "text": "After work I stopped by the market to pick up a few things for dinner. I grabbed some tomatoes, eggs, and a bunch of green onions. When I got home, I put on some music and started washing the vegetables. I cracked two eggs into a bowl and beat them quickly with a fork. The pan was hot, so the eggs cooked in just a minute. I added the tomatoes and stirred everything together. Dinner was simple, but it tasted great after a long day."
+ },
+ {
+  "theme": "早晨通勤",
+  "text": "I grab my coffee and head out the door, checking the time on my phone. The bus is already waiting at the corner, so I jog a little to catch it. Inside, I find a seat near the window and put in my earbuds. The ride takes about twenty minutes, and I usually listen to a podcast or just watch the city go by. When my stop comes, I thank the driver and step off. A short walk later, I'm at the office, ready to start the day."
+ },
+ {
+  "theme": "做晚饭",
+  "text": "I open the fridge and see what's left from the weekend: some chicken, a few carrots, and half an onion. I chop everything up while the pan heats on the stove. A little oil, then the onion goes in first, and the kitchen starts to smell great. I add the chicken and carrots, stir them around, and pour in some sauce. While that cooks, I set the table and pour myself a glass of water. Ten minutes later, dinner is ready, and I sit down to eat."
  }
 ];
