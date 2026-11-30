@@ -5238,6 +5238,14 @@ var DAILY5_WORDS = [
   "example": "She constantly checks her phone at work.",
   "exampleZh": "她上班时不停地看手机。",
   "pos": "副词"
+ },
+ {
+  "word": "gradually",
+  "phonetic": "/ˈɡrædʒuəli/",
+  "zh": "逐渐地",
+  "example": "The pain gradually went away.",
+  "exampleZh": "疼痛逐渐消失了。",
+  "pos": "副词"
  }
 ];
 var DAILY5_SENTENCES = [
@@ -8611,6 +8619,36 @@ var DAILY5_SENTENCES = [
  {
   "en": "I'm running low on milk at home.",
   "zh": "我家牛奶快没了。",
+  "scene": "生活",
+  "tag": "生活"
+ },
+ {
+  "en": "Hit me up when you're free.",
+  "zh": "你有空的时候联系我。",
+  "scene": "社交",
+  "tag": "社交"
+ },
+ {
+  "en": "I'll swing by after work.",
+  "zh": "我下班后顺路过去。",
+  "scene": "生活",
+  "tag": "生活"
+ },
+ {
+  "en": "Can you get this out today?",
+  "zh": "这批货今天能发出去吗？",
+  "scene": "外贸物流",
+  "tag": "外贸物流"
+ },
+ {
+  "en": "I'm swamped, can it wait?",
+  "zh": "我忙不过来，能等会儿吗？",
+  "scene": "职场",
+  "tag": "职场"
+ },
+ {
+  "en": "Let's grab a bite real quick.",
+  "zh": "咱们快点吃点东西吧。",
   "scene": "生活",
   "tag": "生活"
  }
@@ -13463,6 +13501,54 @@ var DAILY5_DIALOGUES = [
     "collect": false
    }
   ]
+ },
+ {
+  "theme": "商店退换商品",
+  "level": "高级",
+  "lines": [
+   {
+    "role": "顾客",
+    "en": "Hi, I bought this jacket here last week, but it's a bit too tight. I was wondering if I could exchange it for a larger size.",
+    "zh": "你好，我上周在这里买了这件夹克，但有点太紧了。我想知道能不能换一件大一号的。",
+    "collect": false
+   },
+   {
+    "role": "店员",
+    "en": "Of course. Do you happen to have the receipt with you?",
+    "zh": "当然可以。你带收据了吗？",
+    "collect": false
+   },
+   {
+    "role": "顾客",
+    "en": "Yes, I do. Here it is. I also noticed a small stain on the sleeve, so I'd prefer a different one if possible.",
+    "zh": "带了，给你。我还注意到袖子上有个小污点，所以如果可以的话，我想换一件别的。",
+    "collect": false
+   },
+   {
+    "role": "店员",
+    "en": "I'm sorry about that. Let me check our stock to see if we have the same color in a larger size.",
+    "zh": "很抱歉。让我查一下库存，看看同色的大一号还有没有。",
+    "collect": false
+   },
+   {
+    "role": "顾客",
+    "en": "That would be great. If you don't have it, could I get a refund instead?",
+    "zh": "那太好了。如果没有的话，我可以退款吗？",
+    "collect": false
+   },
+   {
+    "role": "店员",
+    "en": "Absolutely. Either way works. Just give me a moment, please.",
+    "zh": "当然可以。两种方式都行。请稍等一下。",
+    "collect": false
+   },
+   {
+    "role": "顾客",
+    "en": "No problem. I appreciate your help.",
+    "zh": "没问题。谢谢你的帮忙。",
+    "collect": false
+   }
+  ]
  }
 ];
 var DAILY5_PROMPTS = [
@@ -17400,6 +17486,26 @@ var DAILY5_PROMPTS = [
   "zh": "货代告诉你船期延误，你需要向客户致歉并说明情况。",
   "en": "I'm sorry for the delay—the vessel schedule got pushed back.",
   "hint": "push back 表示“推迟”；破折号后用简单句说明原因，语气自然不生硬。"
+ },
+ {
+  "zh": "同事问你报价单发出去了没有，你说刚发完。",
+  "en": "I just sent it over — let me know if you need anything else.",
+  "hint": "send over 表示“发过去”，比 send 更有动作感；破折号后是常见的补充说明口语。"
+ },
+ {
+  "zh": "仓库说这批货少了两个箱子，你要跟供应商反馈。",
+  "en": "We're short two cartons on this shipment — can you look into it?",
+  "hint": "be short + 数量 表示“少了几个”，look into 是“查一下”，商务邮件和口语都常用。"
+ },
+ {
+  "zh": "留学生跟导师说论文还需要几天才能改完。",
+  "en": "I'm still working on the revisions — I'll need a few more days.",
+  "hint": "work on 表示“在做某事”，revisions 指论文修改；破折号后补充时间，口语中很自然。"
+ },
+ {
+  "zh": "开会时你想确认对方是否收到你昨天发的邮件。",
+  "en": "Just to confirm — did you get the email I sent yesterday?",
+  "hint": "Just to confirm 是会议中确认信息的固定开场；did you get 比 have you received 更口语。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -19086,5 +19192,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "做晚饭",
   "text": "I open the fridge and see what's left from the weekend: some chicken, a few carrots, and half an onion. I chop everything up while the pan heats on the stove. A little oil, then the onion goes in first, and the kitchen starts to smell great. I add the chicken and carrots, stir them around, and pour in some sauce. While that cooks, I set the table and pour myself a glass of water. Ten minutes later, dinner is ready, and I sit down to eat."
+ },
+ {
+  "theme": "早晨通勤",
+  "text": "I grab my coffee and head out the door, checking the time on my phone. The bus is already waiting at the corner, so I jog a little to catch it. Inside, I find a seat near the window and put in my earphones. The ride takes about twenty minutes, and I usually listen to a podcast or just watch the city go by. When my stop comes, I thank the driver and step off. A short walk later, I'm at my office, ready to start the day."
+ },
+ {
+  "theme": "做晚饭",
+  "text": "After a long day, I open the fridge to see what I can cook. There are some vegetables, eggs, and leftover rice, so I decide to make fried rice. I chop the carrots and onions while the pan heats up on the stove. The oil sizzles as I toss everything in, and the kitchen starts to smell amazing. I add a little soy sauce and stir it all together. In ten minutes, dinner is ready, and I sit down to enjoy my simple, warm meal."
  }
 ];
