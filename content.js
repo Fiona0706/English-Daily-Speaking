@@ -5246,6 +5246,22 @@ var DAILY5_WORDS = [
   "example": "The pain gradually went away.",
   "exampleZh": "疼痛逐渐消失了。",
   "pos": "副词"
+ },
+ {
+  "word": "errands",
+  "phonetic": "/ˈerəndz/",
+  "zh": "琐事，跑腿的事",
+  "example": "I have to run a few errands this afternoon.",
+  "exampleZh": "今天下午我得去办几件跑腿的事。",
+  "pos": "名词"
+ },
+ {
+  "word": "give it a shot",
+  "phonetic": "/ɡɪv ɪt ə ʃɑːt/",
+  "zh": "试一试",
+  "example": "I've never cooked this dish, but I'll give it a shot.",
+  "exampleZh": "我从没做过这道菜，但我想试一试。",
+  "pos": "习语"
  }
 ];
 var DAILY5_SENTENCES = [
@@ -8651,6 +8667,18 @@ var DAILY5_SENTENCES = [
   "zh": "咱们快点吃点东西吧。",
   "scene": "生活",
   "tag": "生活"
+ },
+ {
+  "en": "This shipment is running a bit late.",
+  "zh": "这批货有点晚了。",
+  "scene": "外贸物流",
+  "tag": "外贸物流"
+ },
+ {
+  "en": "Could you double-check the tracking number?",
+  "zh": "你能再核对一下运单号吗？",
+  "scene": "外贸物流",
+  "tag": "外贸物流"
  }
 ];
 var DAILY5_DIALOGUES = [
@@ -17506,6 +17534,26 @@ var DAILY5_PROMPTS = [
   "zh": "开会时你想确认对方是否收到你昨天发的邮件。",
   "en": "Just to confirm — did you get the email I sent yesterday?",
   "hint": "Just to confirm 是会议中确认信息的固定开场；did you get 比 have you received 更口语。"
+ },
+ {
+  "zh": "同事问你这批货走空运还是海运，你回答为了赶时间走空运。",
+  "en": "We're shipping it by air to save time.",
+  "hint": "by air / by sea 是固定搭配，中间不加冠词；to save time 表目的。"
+ },
+ {
+  "zh": "老板让你跟进一下报价单，你说今天下班前会发出去。",
+  "en": "I'll send out the quote before the end of the day.",
+  "hint": "send out 指“发出（邮件/文件）”；before the end of the day 是职场常用表达。"
+ },
+ {
+  "zh": "留学生向室友借充电器，顺便说自己明天早课要早起。",
+  "en": "Could I borrow your charger? I've got an early class tomorrow.",
+  "hint": "Could I... 比 Can I... 更礼貌；I've got 是口语中表示“有”的自然说法。"
+ },
+ {
+  "zh": "仓库那边说少了两个箱子，你想确认是不是装货时漏掉了。",
+  "en": "Did we miss two boxes when loading?",
+  "hint": "when + 动名词（loading）表示“在……的时候”，比 when we loaded 更简洁。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -19200,5 +19248,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "做晚饭",
   "text": "After a long day, I open the fridge to see what I can cook. There are some vegetables, eggs, and leftover rice, so I decide to make fried rice. I chop the carrots and onions while the pan heats up on the stove. The oil sizzles as I toss everything in, and the kitchen starts to smell amazing. I add a little soy sauce and stir it all together. In ten minutes, dinner is ready, and I sit down to enjoy my simple, warm meal."
+ },
+ {
+  "theme": "早高峰通勤",
+  "text": "I leave home at seven thirty and walk to the subway station. The platform is crowded, so I stand near the door and put on my headphones. When the train arrives, I step in and hold the rail tightly. At the third stop, I get off and climb the stairs to the street. There is a small coffee shop on the corner, and I grab a cup before work. The line is short today, which makes me happy. I reach the office just before nine and start my day."
+ },
+ {
+  "theme": "做晚饭",
+  "text": "After work, I stop by the grocery store to pick up some vegetables and chicken. When I get home, I wash the rice and put it in the cooker. Then I cut the chicken into small pieces and heat some oil in the pan. The kitchen smells great as the onions start to cook. I add the vegetables and stir everything for a few minutes. While the food is ready, I set the table and pour a glass of water. Finally, I sit down and enjoy my simple dinner."
  }
 ];
