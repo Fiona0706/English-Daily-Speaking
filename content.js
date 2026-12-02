@@ -5262,6 +5262,14 @@ var DAILY5_WORDS = [
   "example": "I've never cooked this dish, but I'll give it a shot.",
   "exampleZh": "我从没做过这道菜，但我想试一试。",
   "pos": "习语"
+ },
+ {
+  "word": "roomy",
+  "phonetic": "/ˈruːmi/",
+  "zh": "宽敞的",
+  "example": "This apartment is small but surprisingly roomy.",
+  "exampleZh": "这套公寓虽小，却出乎意料地宽敞。",
+  "pos": "形容词"
  }
 ];
 var DAILY5_SENTENCES = [
@@ -8679,6 +8687,18 @@ var DAILY5_SENTENCES = [
   "zh": "你能再核对一下运单号吗？",
   "scene": "外贸物流",
   "tag": "外贸物流"
+ },
+ {
+  "en": "Can you send me the tracking number by EOD?",
+  "zh": "你能在下班前把运单号发给我吗？",
+  "scene": "职场",
+  "tag": "职场"
+ },
+ {
+  "en": "Let's touch base real quick after lunch.",
+  "zh": "午饭后我们快速碰一下吧。",
+  "scene": "职场",
+  "tag": "职场"
  }
 ];
 var DAILY5_DIALOGUES = [
@@ -17554,6 +17574,31 @@ var DAILY5_PROMPTS = [
   "zh": "仓库那边说少了两个箱子，你想确认是不是装货时漏掉了。",
   "en": "Did we miss two boxes when loading?",
   "hint": "when + 动名词（loading）表示“在……的时候”，比 when we loaded 更简洁。"
+ },
+ {
+  "zh": "客户催问上周发出的样品什么时候能到，你需要礼貌地回复预计到货时间。",
+  "en": "The samples should arrive by Friday, and I'll keep you posted.",
+  "hint": "keep someone posted 表示“随时告知进展”，比 tell you 更地道；用 should 表示预计，语气不绝对。"
+ },
+ {
+  "zh": "货代通知你船期延误了两天，你要向经理说明情况并给出新的预计到港时间。",
+  "en": "The vessel is running two days late, so the ETA has shifted.",
+  "hint": "run late 表示“晚点、延误”；shift 作不及物动词表示“变动”，比 change 更简洁。"
+ },
+ {
+  "zh": "同事请你帮忙确认报价单里的一个数字，你发现确实写错了，回复说自己马上改。",
+  "en": "Good catch—I'll fix that number and resend the quote right away.",
+  "hint": "Good catch 是口语中“发现得好、多亏你指出”的说法；right away 表示“马上”，口语常用。"
+ },
+ {
+  "zh": "你刚到国外留学，想请室友帮忙解释一下宿舍洗衣机的使用方法。",
+  "en": "Could you walk me through how the washing machine works?",
+  "hint": "walk someone through 表示“一步步讲解、带着做”，比 explain 更口语化；could you 比 can you 更礼貌。"
+ },
+ {
+  "zh": "供应商说原材料涨价了，你需要告诉对方这个价格超出了预算，希望再谈谈。",
+  "en": "That's a bit above our budget—can we work something out?",
+  "hint": "a bit above 缓和语气，避免直接说 too expensive；work something out 表示“商量出解决办法”。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -19256,5 +19301,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "做晚饭",
   "text": "After work, I stop by the grocery store to pick up some vegetables and chicken. When I get home, I wash the rice and put it in the cooker. Then I cut the chicken into small pieces and heat some oil in the pan. The kitchen smells great as the onions start to cook. I add the vegetables and stir everything for a few minutes. While the food is ready, I set the table and pour a glass of water. Finally, I sit down and enjoy my simple dinner."
+ },
+ {
+  "theme": "早晨通勤",
+  "text": "I leave my apartment at seven thirty, and the street is already busy. I walk two blocks to the subway station and swipe my card at the gate. The platform is crowded, so I stand near the edge and wait for the next train. When it arrives, I step inside and hold the pole with one hand. The ride takes about twenty minutes, and I usually listen to music or check the news on my phone. When I get off, I walk up the stairs and head straight to the office. The whole trip is simple, but it gets my day started."
+ },
+ {
+  "theme": "做晚饭",
+  "text": "After work, I stop by the small grocery store near my building. I pick up some tomatoes, fresh chicken, and a bag of rice. Back in my kitchen, I wash the vegetables and cut them into small pieces. I heat a little oil in the pan and add the chicken, then the tomatoes. The kitchen smells warm and the sauce starts to bubble. I cook the rice in the meantime and set the table near the window. When everything is ready, I sit down and enjoy a quiet dinner at home."
  }
 ];
