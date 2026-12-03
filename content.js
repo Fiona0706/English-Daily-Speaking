@@ -5270,6 +5270,22 @@ var DAILY5_WORDS = [
   "example": "This apartment is small but surprisingly roomy.",
   "exampleZh": "这套公寓虽小，却出乎意料地宽敞。",
   "pos": "形容词"
+ },
+ {
+  "word": "briefly",
+  "phonetic": "/ˈbriːfli/",
+  "zh": "简短地",
+  "example": "He briefly explained the new schedule.",
+  "exampleZh": "他简短地解释了新的日程安排。",
+  "pos": "副词"
+ },
+ {
+  "word": "awkwardly",
+  "phonetic": "/ˈɔːkwərdli/",
+  "zh": "尴尬地",
+  "example": "She smiled awkwardly and said nothing.",
+  "exampleZh": "她尴尬地笑了笑，什么也没说。",
+  "pos": "副词"
  }
 ];
 var DAILY5_SENTENCES = [
@@ -8697,6 +8713,24 @@ var DAILY5_SENTENCES = [
  {
   "en": "Let's touch base real quick after lunch.",
   "zh": "午饭后我们快速碰一下吧。",
+  "scene": "职场",
+  "tag": "职场"
+ },
+ {
+  "en": "The shipment is delayed due to customs clearance.",
+  "zh": "这批货因为清关卡住了。",
+  "scene": "外贸物流",
+  "tag": "外贸物流"
+ },
+ {
+  "en": "Can you send me the tracking number by end of day?",
+  "zh": "你今天下班前能把运单号发我吗？",
+  "scene": "外贸物流",
+  "tag": "外贸物流"
+ },
+ {
+  "en": "Let's circle back on this after the meeting.",
+  "zh": "这个我们会后再说吧。",
   "scene": "职场",
   "tag": "职场"
  }
@@ -17599,6 +17633,31 @@ var DAILY5_PROMPTS = [
   "zh": "供应商说原材料涨价了，你需要告诉对方这个价格超出了预算，希望再谈谈。",
   "en": "That's a bit above our budget—can we work something out?",
   "hint": "a bit above 缓和语气，避免直接说 too expensive；work something out 表示“商量出解决办法”。"
+ },
+ {
+  "zh": "客户催问货物什么时候能到港，你需要在邮件里说明预计到港时间。",
+  "en": "The shipment is expected to arrive at the port next Tuesday.",
+  "hint": "be expected to do 表示“预计会……”，比 will 更客观、更常用于商务邮件。"
+ },
+ {
+  "zh": "同事问你为什么报价单还没发出去，你解释说在等财务确认成本。",
+  "en": "I'm waiting on finance to confirm the costs before sending it out.",
+  "hint": "wait on sb 表示“等某人（办某事）”，口语中比 wait for 更强调依赖对方行动。"
+ },
+ {
+  "zh": "仓库通知你这批货少了五箱，你要回复确认并安排补发。",
+  "en": "We're short five boxes, so let's arrange a replacement shipment.",
+  "hint": "be short (of) + 数量表示“缺/少了多少”，商务沟通中很常用。"
+ },
+ {
+  "zh": "留学生活里，室友问你要不要一起去超市，你说顺路帮他带东西。",
+  "en": "I'm heading to the store anyway, so I can pick that up for you.",
+  "hint": "be heading to 表示“正要去”，anyway 表示“反正顺路”，语气自然。"
+ },
+ {
+  "zh": "开会时老板问项目进度，你说明天之前会把更新版方案发给大家。",
+  "en": "I'll send everyone the updated proposal by tomorrow.",
+  "hint": "send sb sth 双宾语结构；by + 时间表示“不迟于……之前”。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -19309,5 +19368,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "做晚饭",
   "text": "After work, I stop by the small grocery store near my building. I pick up some tomatoes, fresh chicken, and a bag of rice. Back in my kitchen, I wash the vegetables and cut them into small pieces. I heat a little oil in the pan and add the chicken, then the tomatoes. The kitchen smells warm and the sauce starts to bubble. I cook the rice in the meantime and set the table near the window. When everything is ready, I sit down and enjoy a quiet dinner at home."
+ },
+ {
+  "theme": "早晨通勤",
+  "text": "I usually leave home around seven thirty to avoid the worst of the rush. The walk to the station takes about ten minutes, and I grab a coffee on the way if I'm early enough. The platform is always crowded, so I stand near the back and put my headphones on. On the train, I like to review my schedule for the day and check a few messages. If I get a seat, I might read a chapter of my book. Before I know it, we're pulling into the city, and I'm ready to start work."
+ },
+ {
+  "theme": "下班后做晚饭",
+  "text": "After work, I stop by the grocery store to pick up a few things for dinner. I usually keep it simple on weeknights, so I grab some vegetables, chicken, and a bag of rice. Back home, I put on some music and start chopping onions while the pan heats up. The smell fills the kitchen, and suddenly I'm really hungry. I stir everything together, add a little soy sauce, and let it simmer for ten minutes. By the time I sit down to eat, I feel like I've earned it."
  }
 ];
