@@ -8733,6 +8733,12 @@ var DAILY5_SENTENCES = [
   "zh": "这个我们会后再说吧。",
   "scene": "职场",
   "tag": "职场"
+ },
+ {
+  "en": "Can you shoot me that file real quick?",
+  "zh": "你能赶紧把那个文件发给我吗？",
+  "scene": "职场",
+  "tag": "职场"
  }
 ];
 var DAILY5_DIALOGUES = [
@@ -13631,6 +13637,54 @@ var DAILY5_DIALOGUES = [
     "collect": false
    }
   ]
+ },
+ {
+  "theme": "在商店退换商品",
+  "level": "高级",
+  "lines": [
+   {
+    "role": "顾客",
+    "en": "Hi, I'd like to return this jacket. I bought it last week, but it's a bit too tight.",
+    "zh": "你好，我想退掉这件夹克。我上周买的，但有点太紧了。",
+    "collect": false
+   },
+   {
+    "role": "店员",
+    "en": "Do you have the receipt with you?",
+    "zh": "您带收据了吗？",
+    "collect": false
+   },
+   {
+    "role": "顾客",
+    "en": "Yes, here it is. I was wondering if I could exchange it for a larger size instead of getting a refund.",
+    "zh": "带了，给你。我在想能不能换一件大一号的，而不是退款。",
+    "collect": false
+   },
+   {
+    "role": "店员",
+    "en": "Let me check our stock. Unfortunately, we're out of that color in a larger size, but we do have it in navy.",
+    "zh": "我查一下库存。很遗憾，那个颜色的大号没货了，不过我们有海军蓝的。",
+    "collect": false
+   },
+   {
+    "role": "顾客",
+    "en": "That works for me. Would I need to pay the difference?",
+    "zh": "那可以。我需要补差价吗？",
+    "collect": false
+   },
+   {
+    "role": "店员",
+    "en": "No, it's the same price. I'll process the exchange for you right now.",
+    "zh": "不用，价格一样。我现在就帮您办理换货。",
+    "collect": false
+   },
+   {
+    "role": "顾客",
+    "en": "Perfect. Thanks for being so accommodating.",
+    "zh": "太好了。谢谢你这么通融。",
+    "collect": false
+   }
+  ]
  }
 ];
 var DAILY5_PROMPTS = [
@@ -17658,6 +17712,31 @@ var DAILY5_PROMPTS = [
   "zh": "开会时老板问项目进度，你说明天之前会把更新版方案发给大家。",
   "en": "I'll send everyone the updated proposal by tomorrow.",
   "hint": "send sb sth 双宾语结构；by + 时间表示“不迟于……之前”。"
+ },
+ {
+  "zh": "客户在邮件里问货物什么时候能到，你需要回复预计到港时间。",
+  "en": "We expect the shipment to arrive by next Friday.",
+  "hint": "用 expect...to do 表达“预计”，by 表示“不迟于某个时间”。"
+ },
+ {
+  "zh": "同事问你报价单发出去了没有，你说已经发了，还在等客户回复。",
+  "en": "I already sent the quote and I'm waiting to hear back.",
+  "hint": "hear back 是“收到回复”的口语说法，用现在进行时表示正在进行。"
+ },
+ {
+  "zh": "老板临时加了一个任务，你手头很忙，想说明这周可能做不完。",
+  "en": "I don't think I can get it done this week.",
+  "hint": "I don't think 比 I think...not 更地道；get it done 表示“把它完成”。"
+ },
+ {
+  "zh": "在留学生活中，室友问你要不要一起去超市，你说好，顺便买点牛奶。",
+  "en": "Sure, I'll come along and grab some milk too.",
+  "hint": "come along 表示“一起去”，grab 在口语里是“顺手拿/买”。"
+ },
+ {
+  "zh": "物流出问题，客户催得很急，你打电话向货代确认最新进展。",
+  "en": "Could you check with the forwarder and let me know?",
+  "hint": "check with 表示“向某人确认”，let me know 是常用的礼貌请求。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -19376,5 +19455,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "下班后做晚饭",
   "text": "After work, I stop by the grocery store to pick up a few things for dinner. I usually keep it simple on weeknights, so I grab some vegetables, chicken, and a bag of rice. Back home, I put on some music and start chopping onions while the pan heats up. The smell fills the kitchen, and suddenly I'm really hungry. I stir everything together, add a little soy sauce, and let it simmer for ten minutes. By the time I sit down to eat, I feel like I've earned it."
+ },
+ {
+  "theme": "早晨通勤",
+  "text": "I usually leave home around seven thirty to avoid the worst traffic. The subway is always crowded, so I stand near the door and listen to a podcast. Today the train was delayed for ten minutes because of a signal problem. I almost called my boss, but then the doors finally closed. When I got to the office, I grabbed a coffee and sat down just in time for the morning meeting. It wasn't the best start, but at least I made it."
+ },
+ {
+  "theme": "做晚饭",
+  "text": "After work, I stopped by the supermarket to pick up some vegetables and chicken. I decided to make a simple stir-fry because I was really hungry. First, I washed the vegetables and cut the chicken into small pieces. Then I heated some oil in the pan and added garlic. The kitchen smelled amazing within a minute. I tossed everything together with a little soy sauce and served it over rice. It was nothing fancy, but it tasted great after a long day."
  }
 ];
