@@ -8739,6 +8739,12 @@ var DAILY5_SENTENCES = [
   "zh": "你能赶紧把那个文件发给我吗？",
   "scene": "职场",
   "tag": "职场"
+ },
+ {
+  "en": "That party was a total blast last night.",
+  "zh": "昨晚那个派对真是太嗨了。",
+  "scene": "社交",
+  "tag": "社交"
  }
 ];
 var DAILY5_DIALOGUES = [
@@ -13685,6 +13691,54 @@ var DAILY5_DIALOGUES = [
     "collect": false
    }
   ]
+ },
+ {
+  "theme": "退换有质量问题的商品",
+  "level": "高级",
+  "lines": [
+   {
+    "role": "顾客",
+    "en": "Hi, I'd like to return this jacket. I bought it last week, but the zipper broke the first time I wore it.",
+    "zh": "你好，我想退掉这件夹克。我上周买的，但第一次穿的时候拉链就坏了。",
+    "collect": false
+   },
+   {
+    "role": "店员",
+    "en": "I'm sorry to hear that. Do you have the receipt with you?",
+    "zh": "很抱歉听到这个。你带收据了吗？",
+    "collect": false
+   },
+   {
+    "role": "顾客",
+    "en": "Yes, here it is. I'd prefer a refund rather than an exchange, if that's possible.",
+    "zh": "带了，在这里。如果可以的话，我更希望退款而不是换货。",
+    "collect": false
+   },
+   {
+    "role": "店员",
+    "en": "Let me check our policy. Since it's a quality issue, you're entitled to a full refund within thirty days.",
+    "zh": "让我查一下我们的规定。因为这是质量问题，三十天内你可以全额退款。",
+    "collect": false
+   },
+   {
+    "role": "顾客",
+    "en": "That's good to know. Will the refund go back to my credit card?",
+    "zh": "那太好了。退款会退到我的信用卡里吗？",
+    "collect": false
+   },
+   {
+    "role": "店员",
+    "en": "Yes, it should show up on your statement within three to five business days.",
+    "zh": "是的，三到五个工作日内应该会出现在你的账单上。",
+    "collect": false
+   },
+   {
+    "role": "顾客",
+    "en": "Perfect. Thanks for sorting this out so quickly.",
+    "zh": "太好了。谢谢你这么快解决这件事。",
+    "collect": false
+   }
+  ]
  }
 ];
 var DAILY5_PROMPTS = [
@@ -17737,6 +17791,31 @@ var DAILY5_PROMPTS = [
   "zh": "物流出问题，客户催得很急，你打电话向货代确认最新进展。",
   "en": "Could you check with the forwarder and let me know?",
   "hint": "check with 表示“向某人确认”，let me know 是常用的礼貌请求。"
+ },
+ {
+  "zh": "向客户解释货物因港口拥堵会晚到几天",
+  "en": "Your shipment will be delayed a few days due to port congestion.",
+  "hint": "用 due to 引出原因；shipment 指“货物/一批货”，delay 用被动 will be delayed。"
+ },
+ {
+  "zh": "请同事帮忙核对一下提单上的收货人信息",
+  "en": "Could you double-check the consignee details on the bill of lading?",
+  "hint": "Could you + 动词原形表礼貌请求；double-check 是“复核”，consignee 指“收货人”。"
+ },
+ {
+  "zh": "在会议上说明这个报价有效期只有两周",
+  "en": "Just so you know, this quote is only valid for two weeks.",
+  "hint": "Just so you know 用于提前告知；be valid for + 时间段表示“有效期”。"
+ },
+ {
+  "zh": "给导师发邮件说作业会晚交一天",
+  "en": "I'm writing to let you know my assignment will be a day late.",
+  "hint": "I'm writing to let you know 是邮件开头常用句式；a day late 表示“晚一天”。"
+ },
+ {
+  "zh": "和房东沟通说房间的空调坏了需要维修",
+  "en": "The air conditioner in my room is broken and needs to be fixed.",
+  "hint": "need to be + 过去分词表“需要被……”；用 and 连接两个情况，语气平和。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -19463,5 +19542,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "做晚饭",
   "text": "After work, I stopped by the supermarket to pick up some vegetables and chicken. I decided to make a simple stir-fry because I was really hungry. First, I washed the vegetables and cut the chicken into small pieces. Then I heated some oil in the pan and added garlic. The kitchen smelled amazing within a minute. I tossed everything together with a little soy sauce and served it over rice. It was nothing fancy, but it tasted great after a long day."
+ },
+ {
+  "theme": "早高峰通勤",
+  "text": "I usually leave home around seven thirty to avoid the worst of the rush. The platform is already crowded, and everyone is staring at their phones. When the train finally arrives, I squeeze in near the door and hold on to the rail. At the third stop, a woman with a huge backpack pushes past me, and I nearly lose my balance. I get off two stops later and grab a coffee before walking the last few blocks to the office. It's not the most relaxing start to the day, but I've gotten used to it."
+ },
+ {
+  "theme": "临时开会",
+  "text": "My manager called a last-minute meeting this morning, so I had to drop everything and rush to the small conference room. Nobody really knew what the agenda was, and half the team showed up late. She spent the first ten minutes explaining a new project, then asked us for feedback on the spot. I suggested we split the tasks and set clear deadlines, which everyone seemed to agree with. By the end, we had a rough plan and a much better idea of what to do next. Honestly, it went smoother than I expected."
  }
 ];
