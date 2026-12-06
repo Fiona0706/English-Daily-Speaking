@@ -8745,6 +8745,18 @@ var DAILY5_SENTENCES = [
   "zh": "昨晚那个派对真是太嗨了。",
   "scene": "社交",
   "tag": "社交"
+ },
+ {
+  "en": "I'm totally swamped this week, no time.",
+  "zh": "我这周忙得脚不沾地，没时间。",
+  "scene": "职场",
+  "tag": "职场"
+ },
+ {
+  "en": "Let's grab a bite after work, my treat.",
+  "zh": "下班后一起去吃点东西吧，我请客。",
+  "scene": "社交",
+  "tag": "社交"
  }
 ];
 var DAILY5_DIALOGUES = [
@@ -17816,6 +17828,31 @@ var DAILY5_PROMPTS = [
   "zh": "和房东沟通说房间的空调坏了需要维修",
   "en": "The air conditioner in my room is broken and needs to be fixed.",
   "hint": "need to be + 过去分词表“需要被……”；用 and 连接两个情况，语气平和。"
+ },
+ {
+  "zh": "客户要求把原定下周三的出货日期提前到本周五，你需要确认工厂能否赶上。",
+  "en": "Could we pull the shipment date forward to this Friday?",
+  "hint": "用 could we 开头委婉提出请求；pull forward 表示“提前”，比 make earlier 更地道。"
+ },
+ {
+  "zh": "货代的报价比上个月涨了不少，你想请对方解释一下涨价原因。",
+  "en": "Can you walk me through why the freight rate went up?",
+  "hint": "walk me through 意为“详细说明/解释清楚”；why 引导的从句作宾语，语序用陈述句。"
+ },
+ {
+  "zh": "同事临时请假，你想请他交接一下手头正在跟进的订单。",
+  "en": "Could you hand off the orders you're working on before you go?",
+  "hint": "hand off 表示“交接”；you're working on 是省略关系代词的定语从句，修饰 orders。"
+ },
+ {
+  "zh": "留学生活中，你想问室友能否顺路帮你从超市带点东西回来。",
+  "en": "Would you mind grabbing a few things for me at the store?",
+  "hint": "Would you mind + doing 表示礼貌请求；grab 在口语中意为“顺手拿/买”。"
+ },
+ {
+  "zh": "开会时你想打断对方，确认他说的交货期限具体是哪一周。",
+  "en": "Sorry to jump in, but which week exactly is the delivery deadline?",
+  "hint": "Sorry to jump in 是打断别人时的礼貌开场；exactly 放在疑问词后加强追问语气。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -19550,5 +19587,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "临时开会",
   "text": "My manager called a last-minute meeting this morning, so I had to drop everything and rush to the small conference room. Nobody really knew what the agenda was, and half the team showed up late. She spent the first ten minutes explaining a new project, then asked us for feedback on the spot. I suggested we split the tasks and set clear deadlines, which everyone seemed to agree with. By the end, we had a rough plan and a much better idea of what to do next. Honestly, it went smoother than I expected."
+ },
+ {
+  "theme": "早晨通勤",
+  "text": "I usually leave home around seven thirty to avoid the worst of the rush. The walk to the station takes about ten minutes, and I grab a coffee on the way. The platform is always crowded, so I stand near the back where it's a bit quieter. On the train, I put on my headphones and listen to a podcast. It's a nice way to wake up before the day really starts. When I get off, I still have a short walk to the office. By the time I sit down at my desk, I feel ready to work."
+ },
+ {
+  "theme": "做晚饭",
+  "text": "After a long day, I like to cook something simple at home. Tonight I'm making pasta with tomatoes and garlic. First I boil some water and chop the vegetables. While the pasta cooks, I heat the sauce in a pan and add a little salt. The kitchen smells amazing, and I can't wait to eat. I usually play some music while I cook, which makes the whole thing more relaxing. When everything is ready, I sit down by the window and enjoy my meal. It's a small routine, but it helps me unwind."
  }
 ];
