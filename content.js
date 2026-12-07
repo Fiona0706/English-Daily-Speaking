@@ -8757,6 +8757,12 @@ var DAILY5_SENTENCES = [
   "zh": "下班后一起去吃点东西吧，我请客。",
   "scene": "社交",
   "tag": "社交"
+ },
+ {
+  "en": "You good? You look kinda out of it.",
+  "zh": "你还好吗？你看起来有点心不在焉。",
+  "scene": "社交",
+  "tag": "社交"
  }
 ];
 var DAILY5_DIALOGUES = [
@@ -17853,6 +17859,21 @@ var DAILY5_PROMPTS = [
   "zh": "开会时你想打断对方，确认他说的交货期限具体是哪一周。",
   "en": "Sorry to jump in, but which week exactly is the delivery deadline?",
   "hint": "Sorry to jump in 是打断别人时的礼貌开场；exactly 放在疑问词后加强追问语气。"
+ },
+ {
+  "zh": "同事问你报价是否包含运费，你说明报价不含运费。",
+  "en": "The quote doesn't include shipping costs.",
+  "hint": "否定用 doesn't include；shipping costs 指运费，比 freight 更口语。"
+ },
+ {
+  "zh": "留学生向房东说明热水器坏了，希望尽快维修。",
+  "en": "The water heater isn't working—could you get it fixed soon?",
+  "hint": "isn't working 表示“坏了/不运转”；破折号后接请求，could you 更礼貌。"
+ },
+ {
+  "zh": "物流出问题导致延误，你向客户道歉并说明会跟进处理。",
+  "en": "I'm sorry for the delay—I'll follow up and keep you posted.",
+  "hint": "keep someone posted 表示“随时告知进展”，口语常用。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -19595,5 +19616,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "做晚饭",
   "text": "After a long day, I like to cook something simple at home. Tonight I'm making pasta with tomatoes and garlic. First I boil some water and chop the vegetables. While the pasta cooks, I heat the sauce in a pan and add a little salt. The kitchen smells amazing, and I can't wait to eat. I usually play some music while I cook, which makes the whole thing more relaxing. When everything is ready, I sit down by the window and enjoy my meal. It's a small routine, but it helps me unwind."
+ },
+ {
+  "theme": "早高峰通勤",
+  "text": "I usually leave home around seven thirty, just before the worst of the rush. The platform is already crowded, but the trains come every few minutes, so it moves faster than it looks. I put on my headphones and stand near the door, watching the city slide past. Sometimes I grab a coffee from the cart by the exit and sip it slowly on the walk to the office. By the time I sit down at my desk, I feel awake and ready for the day."
+ },
+ {
+  "theme": "在家做晚饭",
+  "text": "When I get home, the first thing I do is open the fridge and see what's left. Tonight there's some chicken, a few peppers, and half an onion, so I decide to stir-fry everything with rice. I chop the vegetables while the pan heats up, and the kitchen starts to smell really good. I toss in some soy sauce, taste it, and add a little more. It's nothing fancy, but it's hot and fresh, and that's exactly what I want after a long day."
  }
 ];
