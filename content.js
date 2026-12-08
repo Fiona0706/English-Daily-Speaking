@@ -5286,6 +5286,14 @@ var DAILY5_WORDS = [
   "example": "She smiled awkwardly and said nothing.",
   "exampleZh": "她尴尬地笑了笑，什么也没说。",
   "pos": "副词"
+ },
+ {
+  "word": "put away",
+  "phonetic": "/pʊt əˈweɪ/",
+  "zh": "把……收起来",
+  "example": "Please put away the dishes after dinner.",
+  "exampleZh": "晚饭后请把碗碟收起来。",
+  "pos": "短语动词"
  }
 ];
 var DAILY5_SENTENCES = [
@@ -8763,6 +8771,12 @@ var DAILY5_SENTENCES = [
   "zh": "你还好吗？你看起来有点心不在焉。",
   "scene": "社交",
   "tag": "社交"
+ },
+ {
+  "en": "The shipment is still stuck at customs.",
+  "zh": "这批货还卡在海关。",
+  "scene": "外贸物流",
+  "tag": "外贸物流"
  }
 ];
 var DAILY5_DIALOGUES = [
@@ -17874,6 +17888,31 @@ var DAILY5_PROMPTS = [
   "zh": "物流出问题导致延误，你向客户道歉并说明会跟进处理。",
   "en": "I'm sorry for the delay—I'll follow up and keep you posted.",
   "hint": "keep someone posted 表示“随时告知进展”，口语常用。"
+ },
+ {
+  "zh": "客户催问上周发出的那批货什么时候能到港，你想请他再耐心等两天。",
+  "en": "Could you bear with us for a couple more days?",
+  "hint": "用 Could you bear with us 委婉请对方耐心等待，比 Please wait 更客气。"
+ },
+ {
+  "zh": "同事问你报价单什么时候能发出去，你说今天下班前一定搞定。",
+  "en": "I'll have the quote out by the end of the day.",
+  "hint": "用 have something out 表示把文件发出去，by the end of the day 指下班前。"
+ },
+ {
+  "zh": "货代说船期延误了，你向老板解释这不是我们的责任。",
+  "en": "The delay is out of our hands, not ours to control.",
+  "hint": "out of one's hands 表示某事不在自己掌控之中，口语常用。"
+ },
+ {
+  "zh": "留学生问同学能不能借一下课堂笔记，因为你上周生病缺课了。",
+  "en": "Could I borrow your notes? I was out sick last week.",
+  "hint": "be out sick 表示因病缺勤，比 I was sick 更地道。"
+ },
+ {
+  "zh": "面试时对方问你对加班怎么看，你表示忙季时完全能配合。",
+  "en": "I'm totally fine with overtime during the busy season.",
+  "hint": "be fine with something 表示可以接受某事，during 后接时间段。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -19624,5 +19663,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "在家做晚饭",
   "text": "When I get home, the first thing I do is open the fridge and see what's left. Tonight there's some chicken, a few peppers, and half an onion, so I decide to stir-fry everything with rice. I chop the vegetables while the pan heats up, and the kitchen starts to smell really good. I toss in some soy sauce, taste it, and add a little more. It's nothing fancy, but it's hot and fresh, and that's exactly what I want after a long day."
+ },
+ {
+  "theme": "早高峰通勤",
+  "text": "I usually leave home around seven thirty, just before the rush gets really bad. The subway is only a five-minute walk, but on rainy days it feels much longer. This morning the platform was packed, so I let two trains go by before squeezing in. I stood near the door and listened to a podcast to pass the time. When I finally got off downtown, I grabbed a coffee and walked the last few blocks. It's not the most relaxing start, but at least I made it to the office on time."
+ },
+ {
+  "theme": "做晚饭",
+  "text": "After work I stopped by the grocery store to pick up a few things for dinner. I decided to make pasta with tomatoes, garlic, and whatever veggies looked fresh. Once I got home, I put on some music and started boiling water. The sauce took about fifteen minutes, and the whole kitchen smelled amazing. I set the table, poured a glass of water, and sat down to eat. Cooking after a long day can be tiring, but it's also a nice way to slow down and enjoy the evening."
  }
 ];
