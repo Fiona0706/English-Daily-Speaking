@@ -8777,6 +8777,12 @@ var DAILY5_SENTENCES = [
   "zh": "这批货还卡在海关。",
   "scene": "外贸物流",
   "tag": "外贸物流"
+ },
+ {
+  "en": "That party was totally off the hook!",
+  "zh": "那个派对简直太棒了！",
+  "scene": "社交",
+  "tag": "社交"
  }
 ];
 var DAILY5_DIALOGUES = [
@@ -13771,6 +13777,60 @@ var DAILY5_DIALOGUES = [
     "collect": false
    }
   ]
+ },
+ {
+  "theme": "退换一件有问题的商品",
+  "level": "高级",
+  "lines": [
+   {
+    "role": "顾客",
+    "en": "Hi, I'd like to return this jacket. I bought it last week, but the zipper broke the first time I wore it.",
+    "zh": "你好，我想退这件夹克。我上周买的，但第一次穿拉链就坏了。",
+    "collect": false
+   },
+   {
+    "role": "店员",
+    "en": "I'm sorry to hear that. Do you have the receipt with you?",
+    "zh": "很抱歉听到这个。你带收据了吗？",
+    "collect": false
+   },
+   {
+    "role": "顾客",
+    "en": "Yes, here it is. I'd prefer a refund rather than an exchange, if that's possible.",
+    "zh": "带了，给你。如果可以的话，我更希望退款而不是换货。",
+    "collect": false
+   },
+   {
+    "role": "店员",
+    "en": "Let me check our policy. Since it's a manufacturing defect and you're within thirty days, a full refund shouldn't be a problem.",
+    "zh": "让我查一下我们的规定。因为这是制造缺陷，而且还在三十天内，全额退款应该没问题。",
+    "collect": false
+   },
+   {
+    "role": "顾客",
+    "en": "That's a relief. Will it go back to my original payment method?",
+    "zh": "那就放心了。退款会退回到我原来的付款方式吗？",
+    "collect": false
+   },
+   {
+    "role": "店员",
+    "en": "Yes, it usually takes three to five business days to show up on your card.",
+    "zh": "是的，通常三到五个工作日会退到你的卡上。",
+    "collect": false
+   },
+   {
+    "role": "顾客",
+    "en": "Perfect. Thanks for sorting that out so quickly.",
+    "zh": "太好了。谢谢你这么快就处理好。",
+    "collect": false
+   },
+   {
+    "role": "店员",
+    "en": "No problem at all. Sorry again for the inconvenience.",
+    "zh": "完全没问题。再次为给你带来的不便道歉。",
+    "collect": false
+   }
+  ]
  }
 ];
 var DAILY5_PROMPTS = [
@@ -17913,6 +17973,31 @@ var DAILY5_PROMPTS = [
   "zh": "面试时对方问你对加班怎么看，你表示忙季时完全能配合。",
   "en": "I'm totally fine with overtime during the busy season.",
   "hint": "be fine with something 表示可以接受某事，during 后接时间段。"
+ },
+ {
+  "zh": "客户催问上周发出的海运货物现在到哪了，你回复说正在查船期，稍后给确切位置。",
+  "en": "I'm checking the vessel schedule and will get back to you shortly.",
+  "hint": "用现在进行时表示正在做的事；get back to you 是职场常用的“稍后回复你”，比 reply you 更地道。"
+ },
+ {
+  "zh": "货代通知你原定舱位被甩柜，问你能不能接受下周同一航次。",
+  "en": "Could you accept the same sailing next week instead?",
+  "hint": "instead 放句末表示“改为”；sailing 在外贸里指“航次”，比 shipment 更具体。"
+ },
+ {
+  "zh": "同事问你为什么这票货的运费比上个月高了不少。",
+  "en": "The rates went up because of the peak season surcharge.",
+  "hint": "go up 是“上涨”的口语说法；because of 后接名词，不接句子。"
+ },
+ {
+  "zh": "留学生在小组讨论里提出，能不能把会议改到下午，因为上午有课。",
+  "en": "Can we push the meeting to the afternoon? I have class in the morning.",
+  "hint": "push...to... 表示“把……改到（某时间）”；口语中两个短句并列很常见，不必用 because 连接。"
+ },
+ {
+  "zh": "老板问你这批样品什么时候能寄出，你说包装还没到位，明天一定发。",
+  "en": "The packaging isn't ready yet, but I'll ship them out tomorrow for sure.",
+  "hint": "yet 用于否定句句末表示“还没”；ship out 是“发货”的常用短语，for sure 加强语气。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -19671,5 +19756,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "做晚饭",
   "text": "After work I stopped by the grocery store to pick up a few things for dinner. I decided to make pasta with tomatoes, garlic, and whatever veggies looked fresh. Once I got home, I put on some music and started boiling water. The sauce took about fifteen minutes, and the whole kitchen smelled amazing. I set the table, poured a glass of water, and sat down to eat. Cooking after a long day can be tiring, but it's also a nice way to slow down and enjoy the evening."
+ },
+ {
+  "theme": "早高峰通勤",
+  "text": "I leave my apartment at seven thirty and walk to the subway station. The streets are already busy with people rushing to work. When the train arrives, it is so crowded that I can barely move my arms. I hold my bag tightly and listen to a podcast to pass the time. At my stop, I squeeze through the crowd and hurry up the stairs. The fresh air outside feels great after ten minutes underground. I grab a coffee and walk the last few blocks to my office."
+ },
+ {
+  "theme": "做晚饭",
+  "text": "I get home around six and open the fridge to see what I can cook. There are some tomatoes, eggs, and half a bag of noodles. I chop the tomatoes while the water starts to boil. Then I beat the eggs and pour them into a hot pan with a little oil. The kitchen smells wonderful as everything sizzles. I add the noodles and stir everything together. Ten minutes later, I sit down with a warm bowl of food and finally relax."
  }
 ];
