@@ -8783,6 +8783,18 @@ var DAILY5_SENTENCES = [
   "zh": "那个派对简直太棒了！",
   "scene": "社交",
   "tag": "社交"
+ },
+ {
+  "en": "Long time no see! How have you been?",
+  "zh": "好久不见！你最近怎么样？",
+  "scene": "社交",
+  "tag": "社交"
+ },
+ {
+  "en": "Let's grab a coffee after work sometime.",
+  "zh": "改天下班后一起喝杯咖啡吧。",
+  "scene": "社交",
+  "tag": "社交"
  }
 ];
 var DAILY5_DIALOGUES = [
@@ -17998,6 +18010,31 @@ var DAILY5_PROMPTS = [
   "zh": "老板问你这批样品什么时候能寄出，你说包装还没到位，明天一定发。",
   "en": "The packaging isn't ready yet, but I'll ship them out tomorrow for sure.",
   "hint": "yet 用于否定句句末表示“还没”；ship out 是“发货”的常用短语，for sure 加强语气。"
+ },
+ {
+  "zh": "向客户解释因港口拥堵，货物可能延迟一周到港。",
+  "en": "Due to port congestion, your shipment may arrive a week late.",
+  "hint": "due to 后接名词短语表原因；may + 动词原形表示可能性。"
+ },
+ {
+  "zh": "在邮件中请对方确认订单数量，以便安排生产。",
+  "en": "Please confirm the order quantity so we can schedule production.",
+  "hint": "so (that) 引导目的状语从句，口语中常省略 that。"
+ },
+ {
+  "zh": "跟同事说这批货的装箱单数据需要再核对一遍。",
+  "en": "We need to double-check the packing list figures for this batch.",
+  "hint": "need to + 动词原形；double-check 为动词，表示“再核实”。"
+ },
+ {
+  "zh": "向导师说明因为航班延误，你会晚一天到校报到。",
+  "en": "Because my flight was delayed, I'll check in a day late.",
+  "hint": "because 引导原因状语从句；'ll 为 will 的缩写，后接动词原形。"
+ },
+ {
+  "zh": "和物流公司确认提货时间是否还能提前到明天上午。",
+  "en": "Can we move the pickup to tomorrow morning instead?",
+  "hint": "move...to... 表示把时间改到某时；instead 放句末表“改为”。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -19764,5 +19801,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "做晚饭",
   "text": "I get home around six and open the fridge to see what I can cook. There are some tomatoes, eggs, and half a bag of noodles. I chop the tomatoes while the water starts to boil. Then I beat the eggs and pour them into a hot pan with a little oil. The kitchen smells wonderful as everything sizzles. I add the noodles and stir everything together. Ten minutes later, I sit down with a warm bowl of food and finally relax."
+ },
+ {
+  "theme": "早高峰通勤",
+  "text": "I leave home at seven thirty every morning and walk to the subway station. The platform is always crowded, so I stand near the door. When the train arrives, I step inside and hold on to the rail. I listen to a short podcast on my way to work. It takes about twenty minutes to reach my stop. Then I walk up the stairs and grab a coffee before heading to the office."
+ },
+ {
+  "theme": "做晚饭",
+  "text": "After work, I stop by the grocery store to pick up some vegetables and chicken. Back home, I wash the rice and put it in the cooker. Then I chop the vegetables and heat some oil in the pan. The chicken sizzles as it hits the pan, and the kitchen smells amazing. I stir everything together and add a little salt. Dinner is ready in about thirty minutes, and I finally sit down to eat."
  }
 ];
