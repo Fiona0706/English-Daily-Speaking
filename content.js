@@ -18035,6 +18035,31 @@ var DAILY5_PROMPTS = [
   "zh": "和物流公司确认提货时间是否还能提前到明天上午。",
   "en": "Can we move the pickup to tomorrow morning instead?",
   "hint": "move...to... 表示把时间改到某时；instead 放句末表“改为”。"
+ },
+ {
+  "zh": "客户催问货物什么时候能到港，你需要给出预计时间。",
+  "en": "It should arrive at the port by early next week.",
+  "hint": "用 should + 动词原形表示较有把握的预计；by + 时间表示“不迟于”。"
+ },
+ {
+  "zh": "同事问你报价是否包含运费，你说明报价不含运费。",
+  "en": "The quote doesn't cover shipping costs.",
+  "hint": "cover 在此意为“包含、涵盖”；否定用 doesn't + 动词原形。"
+ },
+ {
+  "zh": "留学生向房东说明热水器坏了，请对方尽快安排维修。",
+  "en": "The water heater is broken—could you send someone to fix it?",
+  "hint": "could you + 动词原形是礼貌请求；破折号后引出请求，口语中常用。"
+ },
+ {
+  "zh": "开会时你需要确认对方是否收到你昨天发的文件。",
+  "en": "Did you get the file I sent yesterday?",
+  "hint": "省略 that 的定语从句 I sent yesterday 修饰 file；口语中常用 get 代替 receive。"
+ },
+ {
+  "zh": "你需要请同事帮忙跟进一个紧急订单，并说明会同步进度。",
+  "en": "Could you follow up on this urgent order? I'll keep you posted.",
+  "hint": "follow up on 意为“跟进”；keep someone posted 是“随时告知进展”的地道说法。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -19809,5 +19834,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "做晚饭",
   "text": "After work, I stop by the grocery store to pick up some vegetables and chicken. Back home, I wash the rice and put it in the cooker. Then I chop the vegetables and heat some oil in the pan. The chicken sizzles as it hits the pan, and the kitchen smells amazing. I stir everything together and add a little salt. Dinner is ready in about thirty minutes, and I finally sit down to eat."
+ },
+ {
+  "theme": "早高峰通勤",
+  "text": "I usually leave home around seven thirty to avoid the worst of the rush. This morning the platform was packed, so I stood near the yellow line and waited for the next train. When it finally arrived, I squeezed in and held onto the pole with one hand. The ride took about twenty minutes, and I listened to a podcast the whole way. By the time I got off, the sun was already bright and the streets were full of people. I grabbed a coffee near the office and walked in just before nine."
+ },
+ {
+  "theme": "做晚饭",
+  "text": "After work I stopped by the market and picked up some tomatoes, eggs, and a bunch of green onions. Back home, I washed the vegetables and cracked two eggs into a bowl. I heated some oil in the pan and scrambled the eggs first, then set them aside. Next I stir-fried the tomatoes until they turned soft and juicy. I added the eggs back in, sprinkled in a little salt, and gave everything a quick mix. It took less than fifteen minutes, and the kitchen smelled wonderful. I sat down, put on some music, and enjoyed my simple dinner."
  }
 ];
