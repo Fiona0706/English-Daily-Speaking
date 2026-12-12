@@ -8795,6 +8795,30 @@ var DAILY5_SENTENCES = [
   "zh": "改天下班后一起喝杯咖啡吧。",
   "scene": "社交",
   "tag": "社交"
+ },
+ {
+  "en": "Grab a coffee on the way?",
+  "zh": "路上顺便买杯咖啡？",
+  "scene": "生活",
+  "tag": "生活"
+ },
+ {
+  "en": "The shipment is running a day late.",
+  "zh": "这批货晚了一天。",
+  "scene": "外贸物流",
+  "tag": "外贸物流"
+ },
+ {
+  "en": "Can you send me that file by noon?",
+  "zh": "中午前能把那份文件发我吗？",
+  "scene": "职场",
+  "tag": "职场"
+ },
+ {
+  "en": "I'm totally swamped this week.",
+  "zh": "我这周忙得不可开交。",
+  "scene": "职场",
+  "tag": "职场"
  }
 ];
 var DAILY5_DIALOGUES = [
@@ -13843,6 +13867,60 @@ var DAILY5_DIALOGUES = [
     "collect": false
    }
   ]
+ },
+ {
+  "theme": "在商店退换有问题的商品",
+  "level": "高级",
+  "lines": [
+   {
+    "role": "顾客",
+    "en": "Hi, I'd like to return this jacket. I bought it last week, but the zipper keeps getting stuck.",
+    "zh": "你好，我想退这件夹克。我上周买的，但拉链老是卡住。",
+    "collect": false
+   },
+   {
+    "role": "店员",
+    "en": "I'm sorry to hear that. Do you have the receipt with you?",
+    "zh": "很抱歉听到这个。你带收据了吗？",
+    "collect": false
+   },
+   {
+    "role": "顾客",
+    "en": "Yes, here it is. I'd prefer an exchange if you have the same one in a larger size.",
+    "zh": "带了，在这里。如果同款有大一号的，我更想换一件。",
+    "collect": false
+   },
+   {
+    "role": "店员",
+    "en": "Let me check our stock. Unfortunately, we're out of that size at the moment.",
+    "zh": "我查一下库存。很遗憾，那个尺码目前没货了。",
+    "collect": false
+   },
+   {
+    "role": "顾客",
+    "en": "In that case, could I get a refund instead?",
+    "zh": "那样的话，我可以退款吗？",
+    "collect": false
+   },
+   {
+    "role": "店员",
+    "en": "Of course. Since it's within thirty days and there's a quality issue, we can process a full refund.",
+    "zh": "当然可以。因为还在三十天内，而且是质量问题，我们可以办理全额退款。",
+    "collect": false
+   },
+   {
+    "role": "顾客",
+    "en": "That works for me. Will it go back to my card?",
+    "zh": "这样也行。钱会退回我的卡里吗？",
+    "collect": false
+   },
+   {
+    "role": "店员",
+    "en": "Yes, it should show up within three to five business days. I'll just need your signature here.",
+    "zh": "是的，三到五个工作日内会到账。我只需要你在这里签个名。",
+    "collect": false
+   }
+  ]
  }
 ];
 var DAILY5_PROMPTS = [
@@ -18060,6 +18138,31 @@ var DAILY5_PROMPTS = [
   "zh": "你需要请同事帮忙跟进一个紧急订单，并说明会同步进度。",
   "en": "Could you follow up on this urgent order? I'll keep you posted.",
   "hint": "follow up on 意为“跟进”；keep someone posted 是“随时告知进展”的地道说法。"
+ },
+ {
+  "zh": "客户催问货物什么时候能到港，你需要给出预计时间。",
+  "en": "The shipment should arrive at the port by Friday.",
+  "hint": "用 should + 动词原形表示预计；by + 时间表示“不迟于”。"
+ },
+ {
+  "zh": "同事问你报价是否包含运费，你说明运费另算。",
+  "en": "Shipping costs are not included in the quote.",
+  "hint": "被动语态 are not included；用 in the quote 表示“在报价中”。"
+ },
+ {
+  "zh": "开会时你需要确认大家是否都收到了最新排期表。",
+  "en": "Did everyone get the updated schedule I sent?",
+  "hint": "口语一般疑问句用 Did + 主语 + 动词原形；updated 作定语修饰 schedule。"
+ },
+ {
+  "zh": "向教授申请延长论文截止日期，说明你最近在忙实习。",
+  "en": "Could I get an extension on the paper deadline?",
+  "hint": "Could I get... 是礼貌请求；extension on + 名词表示“对……延期”。"
+ },
+ {
+  "zh": "和房东沟通，说明热水器坏了，希望尽快维修。",
+  "en": "The water heater is broken, so could you fix it soon?",
+  "hint": "用 so 连接因果；could you + 动词原形构成礼貌请求。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -19842,5 +19945,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "做晚饭",
   "text": "After work I stopped by the market and picked up some tomatoes, eggs, and a bunch of green onions. Back home, I washed the vegetables and cracked two eggs into a bowl. I heated some oil in the pan and scrambled the eggs first, then set them aside. Next I stir-fried the tomatoes until they turned soft and juicy. I added the eggs back in, sprinkled in a little salt, and gave everything a quick mix. It took less than fifteen minutes, and the kitchen smelled wonderful. I sat down, put on some music, and enjoyed my simple dinner."
+ },
+ {
+  "theme": "早高峰通勤",
+  "text": "I usually leave home around seven thirty to avoid the worst of the rush. The subway is already packed, so I stand near the door and hold on tight. At the second stop, a woman with a huge bag squeezes in beside me. I check my phone and see that my train is running two minutes late. When we finally reach downtown, everyone rushes out at once. I grab a coffee on my way to the office and try to wake up before my first meeting."
+ },
+ {
+  "theme": "做晚饭",
+  "text": "After work, I stop by the grocery store to pick up a few things for dinner. I grab some chicken, tomatoes, and a bag of rice. Back home, I wash the vegetables and cut them into small pieces. The oil is hot, so I drop in the chicken and stir it quickly. Soon the kitchen smells amazing. I add the tomatoes and let everything cook for ten minutes. Then I sit down, turn on a show, and enjoy my simple meal."
  }
 ];
