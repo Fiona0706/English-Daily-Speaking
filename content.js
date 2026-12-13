@@ -8819,6 +8819,12 @@ var DAILY5_SENTENCES = [
   "zh": "我这周忙得不可开交。",
   "scene": "职场",
   "tag": "职场"
+ },
+ {
+  "en": "I'm running late, save me a seat.",
+  "zh": "我要迟到了，帮我留个座位。",
+  "scene": "生活",
+  "tag": "生活"
  }
 ];
 var DAILY5_DIALOGUES = [
@@ -18163,6 +18169,26 @@ var DAILY5_PROMPTS = [
   "zh": "和房东沟通，说明热水器坏了，希望尽快维修。",
   "en": "The water heater is broken, so could you fix it soon?",
   "hint": "用 so 连接因果；could you + 动词原形构成礼貌请求。"
+ },
+ {
+  "zh": "同事问你这批货为什么延误，你解释是因为海关查验。",
+  "en": "It got held up at customs for inspection.",
+  "hint": "get held up 是“被耽搁”的口语说法，for 后接原因。"
+ },
+ {
+  "zh": "你要在会议上确认大家是否都收到了最新的报价单。",
+  "en": "Did everyone get the updated quote I sent out?",
+  "hint": "用一般过去时问“是否收到”，sent out 作后置定语修饰 quote。"
+ },
+ {
+  "zh": "留学生问室友能不能帮忙代收一个快递包裹。",
+  "en": "Could you grab my package if it shows up?",
+  "hint": "Could you + 动词原形表示礼貌请求，grab 在此意为“顺手拿/代收”。"
+ },
+ {
+  "zh": "你跟主管说这个订单的交期太紧，需要多给两天。",
+  "en": "We're going to need a couple more days on this order.",
+  "hint": "be going to need 表示“将会需要”，a couple more days 意为“再多两天”。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -19953,5 +19979,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "做晚饭",
   "text": "After work, I stop by the grocery store to pick up a few things for dinner. I grab some chicken, tomatoes, and a bag of rice. Back home, I wash the vegetables and cut them into small pieces. The oil is hot, so I drop in the chicken and stir it quickly. Soon the kitchen smells amazing. I add the tomatoes and let everything cook for ten minutes. Then I sit down, turn on a show, and enjoy my simple meal."
+ },
+ {
+  "theme": "早晨通勤",
+  "text": "I leave my apartment at seven thirty every morning and walk two blocks to the subway station. The platform is always crowded, so I stand near the back and put my headphones on. On the train, I usually listen to a short podcast or review my notes for the day. When I get off downtown, I grab a coffee from the small shop on the corner. By the time I reach the office, I feel awake and ready to start work."
+ },
+ {
+  "theme": "做晚饭",
+  "text": "After work, I stop by the grocery store to pick up some vegetables and chicken. Back home, I wash the rice and put it in the cooker first. Then I chop the onions and garlic while the pan heats up on the stove. I stir-fry everything with a little soy sauce and let it cook for a few minutes. The kitchen smells amazing, and I always taste it once before turning off the heat. Finally, I sit down at the table and enjoy my simple homemade dinner."
  }
 ];
