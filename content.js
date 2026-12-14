@@ -8825,6 +8825,12 @@ var DAILY5_SENTENCES = [
   "zh": "我要迟到了，帮我留个座位。",
   "scene": "生活",
   "tag": "生活"
+ },
+ {
+  "en": "Hey, we should totally hang out sometime soon.",
+  "zh": "嘿，我们最近真该找时间聚聚。",
+  "scene": "社交",
+  "tag": "社交"
  }
 ];
 var DAILY5_DIALOGUES = [
@@ -18189,6 +18195,26 @@ var DAILY5_PROMPTS = [
   "zh": "你跟主管说这个订单的交期太紧，需要多给两天。",
   "en": "We're going to need a couple more days on this order.",
   "hint": "be going to need 表示“将会需要”，a couple more days 意为“再多两天”。"
+ },
+ {
+  "zh": "货代通知你船期延误一周，你向客户说明情况并致歉。",
+  "en": "Sorry, but the shipment has been delayed by about a week.",
+  "hint": "delay 用被动 has been delayed by + 时间量；by 表示延误的幅度，about 弱化语气。"
+ },
+ {
+  "zh": "同事问你要报价单，你说马上发邮件给他。",
+  "en": "Sure, I'll send the quote over right away.",
+  "hint": "send sth over 是口语中“发过去”的常用说法；right away 比 immediately 更自然。"
+ },
+ {
+  "zh": "开会时你想插话补充一点，礼貌地说一句。",
+  "en": "Sorry to jump in, but I'd like to add one point.",
+  "hint": "jump in 意为“插话”；Sorry to + 动词 是职场礼貌打断的固定开头。"
+ },
+ {
+  "zh": "留学生跟室友说今晚要熬夜赶论文，让他别等门。",
+  "en": "I'm pulling an all-nighter for my paper, so don't wait up.",
+  "hint": "pull an all-nighter 是“通宵”的地道说法；wait up 指“熬夜等人”，口语常用。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -19987,5 +20013,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "做晚饭",
   "text": "After work, I stop by the grocery store to pick up some vegetables and chicken. Back home, I wash the rice and put it in the cooker first. Then I chop the onions and garlic while the pan heats up on the stove. I stir-fry everything with a little soy sauce and let it cook for a few minutes. The kitchen smells amazing, and I always taste it once before turning off the heat. Finally, I sit down at the table and enjoy my simple homemade dinner."
+ },
+ {
+  "theme": "早高峰通勤",
+  "text": "I leave my apartment at seven forty every morning, because the bus comes at seven fifty. The stop is just around the corner, but it's always crowded with people heading to work. When the bus finally arrives, everyone squeezes in and finds a spot to stand. I usually listen to a podcast on the way, which makes the ride feel shorter. Today the traffic was terrible, so I got off two stops early and walked the rest of the way. I still made it to the office right on time."
+ },
+ {
+  "theme": "做晚饭",
+  "text": "I got home around six and decided to cook something simple for dinner. First, I chopped some onions and garlic while the pan was heating up. Then I added tomatoes and let them cook down for a few minutes. The kitchen smelled amazing, and I could hear the sauce bubbling quietly. I tasted it, added a little salt, and tossed in some pasta. It wasn't fancy at all, but it hit the spot after a long day."
  }
 ];
