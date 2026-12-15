@@ -8831,6 +8831,24 @@ var DAILY5_SENTENCES = [
   "zh": "嘿，我们最近真该找时间聚聚。",
   "scene": "社交",
   "tag": "社交"
+ },
+ {
+  "en": "I'm running a bit late.",
+  "zh": "我要迟到一点。",
+  "scene": "生活",
+  "tag": "生活"
+ },
+ {
+  "en": "Can I get a to-go box?",
+  "zh": "能给我一个打包盒吗？",
+  "scene": "生活",
+  "tag": "生活"
+ },
+ {
+  "en": "When will the shipment arrive?",
+  "zh": "这批货什么时候到？",
+  "scene": "外贸物流",
+  "tag": "外贸物流"
  }
 ];
 var DAILY5_DIALOGUES = [
@@ -13933,6 +13951,48 @@ var DAILY5_DIALOGUES = [
     "collect": false
    }
   ]
+ },
+ {
+  "theme": "商场退换货",
+  "level": "中级",
+  "lines": [
+   {
+    "role": "顾客",
+    "en": "Excuse me, I'd like to return this jacket. I bought it yesterday.",
+    "zh": "打扰一下，我想退掉这件夹克。我昨天买的。",
+    "collect": false
+   },
+   {
+    "role": "店员",
+    "en": "Sure. Is there anything wrong with it?",
+    "zh": "好的。衣服有什么问题吗？",
+    "collect": false
+   },
+   {
+    "role": "顾客",
+    "en": "It's a bit too tight. I think I need a larger size.",
+    "zh": "有点太紧了。我想我需要大一号的。",
+    "collect": false
+   },
+   {
+    "role": "店员",
+    "en": "Do you have the receipt with you?",
+    "zh": "你带收据了吗？",
+    "collect": false
+   },
+   {
+    "role": "顾客",
+    "en": "Yes, here it is. Would it be possible to exchange it for a bigger one?",
+    "zh": "带了，给你。可以换成大一号的吗？",
+    "collect": false
+   },
+   {
+    "role": "店员",
+    "en": "No problem. Just give me a minute while I check the stock.",
+    "zh": "没问题。稍等一分钟，我查一下库存。",
+    "collect": false
+   }
+  ]
  }
 ];
 var DAILY5_PROMPTS = [
@@ -18215,6 +18275,31 @@ var DAILY5_PROMPTS = [
   "zh": "留学生跟室友说今晚要熬夜赶论文，让他别等门。",
   "en": "I'm pulling an all-nighter for my paper, so don't wait up.",
   "hint": "pull an all-nighter 是“通宵”的地道说法；wait up 指“熬夜等人”，口语常用。"
+ },
+ {
+  "zh": "客户发邮件催问货物什么时候到港，你回复说已经在查船期，明天给确切时间。",
+  "en": "Let me check the vessel schedule and get back to you tomorrow.",
+  "hint": "用 let me 引出主动承诺；“get back to you”是地道口语的“回复你”，比 reply you 更自然。"
+ },
+ {
+  "zh": "仓库同事说这批货的箱唛贴错了，你让他先别发货，等你确认新标签。",
+  "en": "Hold off on shipping until I confirm the new labels.",
+  "hint": "“hold off on + 动名词”表示“先暂停某动作”；until 后接一般现在时表示将来，不用 will。"
+ },
+ {
+  "zh": "你在留学，教授要求周五前交初稿，你想请同学帮你看一下语法。",
+  "en": "Could you take a quick look at my draft before Friday?",
+  "hint": "“take a quick look at”是“快速看一眼”的常用说法；could you 比 can you 更礼貌，适合请求帮忙。"
+ },
+ {
+  "zh": "开会时你说这个方案成本太高，建议先做个小批量测试再决定。",
+  "en": "Let's run a small test first before we commit to it.",
+  "hint": "“run a test”是“做测试”的固定搭配；before 引导的时间状语从句用一般现在时表将来。"
+ },
+ {
+  "zh": "货代通知你船期延误两天，你要向买方解释并表示会持续跟进。",
+  "en": "The shipment has been delayed by two days, so we'll keep you posted.",
+  "hint": "现在完成时的被动 has been delayed 强调已发生的延误；“keep you posted”意为持续通报进展。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -20021,5 +20106,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "做晚饭",
   "text": "I got home around six and decided to cook something simple for dinner. First, I chopped some onions and garlic while the pan was heating up. Then I added tomatoes and let them cook down for a few minutes. The kitchen smelled amazing, and I could hear the sauce bubbling quietly. I tasted it, added a little salt, and tossed in some pasta. It wasn't fancy at all, but it hit the spot after a long day."
+ },
+ {
+  "theme": "早高峰通勤",
+  "text": "The bus was packed this morning, so I squeezed in near the door and held my bag tight. A woman next to me was reading a novel and didn't look up once. At the third stop, the driver slammed on the brakes, and everyone swayed forward like one big wave. I nearly dropped my coffee, but a man behind me caught my elbow just in time. We laughed and said nothing else. When my stop finally came, I thanked him and stepped out into the cold air. For some reason, that small moment made the rest of the day feel lighter."
+ },
+ {
+  "theme": "在家做晚饭",
+  "text": "I got home late and decided to make something quick for dinner. I chopped an onion, tossed it into the hot pan, and listened to it sizzle. While the pasta boiled, I stirred the sauce and tasted it twice. Honestly, it needed more salt, so I added a pinch and tried again. My phone rang in the middle of it, but I let it go to voicemail. Ten minutes later, I sat down with a full bowl and a glass of water. The kitchen smelled amazing, and I ate every last bite."
  }
 ];
