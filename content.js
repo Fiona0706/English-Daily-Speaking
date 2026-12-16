@@ -5294,6 +5294,14 @@ var DAILY5_WORDS = [
   "example": "Please put away the dishes after dinner.",
   "exampleZh": "晚饭后请把碗碟收起来。",
   "pos": "短语动词"
+ },
+ {
+  "word": "spill",
+  "phonetic": "/spɪl/",
+  "zh": "洒出",
+  "example": "Careful not to spill your coffee on the keyboard.",
+  "exampleZh": "小心别把咖啡洒在键盘上。",
+  "pos": "动词"
  }
 ];
 var DAILY5_SENTENCES = [
@@ -8849,6 +8857,30 @@ var DAILY5_SENTENCES = [
   "zh": "这批货什么时候到？",
   "scene": "外贸物流",
   "tag": "外贸物流"
+ },
+ {
+  "en": "I'm running a bit behind today.",
+  "zh": "我今天有点赶不上时间。",
+  "scene": "生活",
+  "tag": "生活"
+ },
+ {
+  "en": "Let's play it by ear.",
+  "zh": "我们见机行事吧。",
+  "scene": "社交",
+  "tag": "社交"
+ },
+ {
+  "en": "I'll loop you in on this email.",
+  "zh": "我会把这封邮件抄送给你。",
+  "scene": "职场",
+  "tag": "职场"
+ },
+ {
+  "en": "That works for me, no problem.",
+  "zh": "我这边没问题，可以的。",
+  "scene": "社交",
+  "tag": "社交"
  }
 ];
 var DAILY5_DIALOGUES = [
@@ -18300,6 +18332,31 @@ var DAILY5_PROMPTS = [
   "zh": "货代通知你船期延误两天，你要向买方解释并表示会持续跟进。",
   "en": "The shipment has been delayed by two days, so we'll keep you posted.",
   "hint": "现在完成时的被动 has been delayed 强调已发生的延误；“keep you posted”意为持续通报进展。"
+ },
+ {
+  "zh": "客户催问货期，你要回复说这批货下周就能出运。",
+  "en": "We'll be able to ship this batch next week.",
+  "hint": "be able to 表示“能够”，比 can 更适合正式邮件；ship 在此作动词用，外贸中常说 ship the goods/batch。"
+ },
+ {
+  "zh": "同事问你为什么报价这么高，你解释说原材料涨价了。",
+  "en": "Raw material costs have gone up, that's why.",
+  "hint": "go up 是口语化的“上涨”；that's why 放在句尾可单独成短句，口语中很常见，正式场合可改为 which is why our price is higher。"
+ },
+ {
+  "zh": "你在留学生活中跟室友说，今晚要熬夜赶论文，别等你了。",
+  "en": "I'm pulling an all-nighter on my paper, so don't wait up.",
+  "hint": "pull an all-nighter 是地道表达“熬夜通宵”；wait up 指“熬夜等人”，don't wait up 常用于告诉别人不用等自己。"
+ },
+ {
+  "zh": "开会时你需要打断别人，先礼貌地说一句。",
+  "en": "Sorry to jump in, but I have a quick point.",
+  "hint": "jump in 在会议语境中指“插话/打断”；Sorry to jump in 是常见的礼貌开场，but 后接你要补充的内容。"
+ },
+ {
+  "zh": "物流跟踪显示包裹卡在海关，你打电话给客服询问情况。",
+  "en": "Could you check why my package is stuck at customs?",
+  "hint": "be stuck at 表示“卡在（某处）”；customs 指海关，常用复数形式；Could you check 是电话询问时最自然的礼貌说法。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -20114,5 +20171,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "在家做晚饭",
   "text": "I got home late and decided to make something quick for dinner. I chopped an onion, tossed it into the hot pan, and listened to it sizzle. While the pasta boiled, I stirred the sauce and tasted it twice. Honestly, it needed more salt, so I added a pinch and tried again. My phone rang in the middle of it, but I let it go to voicemail. Ten minutes later, I sat down with a full bowl and a glass of water. The kitchen smelled amazing, and I ate every last bite."
+ },
+ {
+  "theme": "早晨通勤",
+  "text": "I always leave home at seven thirty to beat the rush. This morning the bus was late, so I had to run for the train. Luckily, the platform was not too crowded, and I found a seat near the door. I checked my messages and answered a quick email before my stop. The walk from the station to the office takes about ten minutes. When I arrived, my coworker had already made coffee. It was a busy start, but I felt ready for the day."
+ },
+ {
+  "theme": "做晚饭",
+  "text": "After work, I stopped at the shop to buy some vegetables and pasta. When I got home, I washed the tomatoes and chopped them on the cutting board. I put the pasta in boiling water and poured a little oil in the pan. While the sauce was cooking, I set the table and turned on some music. The smell filled the whole kitchen. I added a pinch of salt, tasted it, and decided it was ready. Dinner was simple, but it tasted great."
  }
 ];
