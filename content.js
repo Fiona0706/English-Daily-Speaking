@@ -8881,6 +8881,24 @@ var DAILY5_SENTENCES = [
   "zh": "我这边没问题，可以的。",
   "scene": "社交",
   "tag": "社交"
+ },
+ {
+  "en": "I'm gonna grab some coffee real quick.",
+  "zh": "我去快速买杯咖啡。",
+  "scene": "生活",
+  "tag": "日常"
+ },
+ {
+  "en": "Could you shoot me that tracking number again?",
+  "zh": "你能再发我一下那个快递单号吗？",
+  "scene": "外贸物流",
+  "tag": "跟单"
+ },
+ {
+  "en": "No worries, take your time on that.",
+  "zh": "没事，那个不着急，慢慢来。",
+  "scene": "社交",
+  "tag": "回应"
  }
 ];
 var DAILY5_DIALOGUES = [
@@ -18357,6 +18375,31 @@ var DAILY5_PROMPTS = [
   "zh": "物流跟踪显示包裹卡在海关，你打电话给客服询问情况。",
   "en": "Could you check why my package is stuck at customs?",
   "hint": "be stuck at 表示“卡在（某处）”；customs 指海关，常用复数形式；Could you check 是电话询问时最自然的礼貌说法。"
+ },
+ {
+  "zh": "客户催问货物到港时间，你需要先确认再回复，不能随口给日期。",
+  "en": "Let me double-check with the carrier and get back to you.",
+  "hint": "双重确认用 double-check with；get back to you 是“回头答复你”的地道说法，比 reply you 更口语。"
+ },
+ {
+  "zh": "老板临时加急一个任务，你手头正忙，请对方给个优先级顺序。",
+  "en": "Sure, but which one should I prioritize?",
+  "hint": "用 prioritize 表示“排优先级”，比 do first 更职场化；which one 指在几件事中选一件。"
+ },
+ {
+  "zh": "留学生约同学一起复习考试，想确认对方什么时候有空。",
+  "en": "Are you free to study together this weekend?",
+  "hint": "be free to do 表示“有空做某事”；study together 自然口语，比 have a study session 更随意。"
+ },
+ {
+  "zh": "向供应商说明这批货包装破损，请对方补发并给出处理方案。",
+  "en": "Could you send replacements and tell me how you'll handle it?",
+  "hint": "Could you 比 Can you 更礼貌；handle it 表示“处理这件事”，避免用 solve 显得绝对。"
+ },
+ {
+  "zh": "入职第一天，向同事自我介绍并说明自己负责哪块工作。",
+  "en": "Hi, I'm new here and I'll be handling shipping documents.",
+  "hint": "I'm new here 是新人自我介绍常用句；will be handling 用进行时表示今后负责的事项，语气比 will handle 更自然。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -20179,5 +20222,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "做晚饭",
   "text": "After work, I stopped at the shop to buy some vegetables and pasta. When I got home, I washed the tomatoes and chopped them on the cutting board. I put the pasta in boiling water and poured a little oil in the pan. While the sauce was cooking, I set the table and turned on some music. The smell filled the whole kitchen. I added a pinch of salt, tasted it, and decided it was ready. Dinner was simple, but it tasted great."
+ },
+ {
+  "theme": "早高峰通勤",
+  "text": "I always leave home around seven thirty, just before the rush gets really bad. The walk to the station takes ten minutes, and I usually grab a coffee on the way. When the train arrives, it is already crowded, so I find a spot near the door and hold on tight. I listen to a podcast for two stops, then put my headphones away so I hear the announcements. The walk from the station to the office wakes me up a bit. By the time I sit down at my desk, I feel ready for the day."
+ },
+ {
+  "theme": "周末做晚饭",
+  "text": "On Saturday evenings I like to cook something simple at home. I check the fridge first and see what needs to be used up. Tonight there is half a cabbage, some carrots, and a little chicken. I chop everything quickly and heat the oil in a big pan. The vegetables sizzle as they hit the pan, and the kitchen smells great. While it cooks, I set the table and rinse the rice. In about twenty minutes, dinner is ready, and I sit down with a smile."
  }
 ];
