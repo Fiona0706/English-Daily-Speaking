@@ -5302,6 +5302,14 @@ var DAILY5_WORDS = [
   "example": "Careful not to spill your coffee on the keyboard.",
   "exampleZh": "小心别把咖啡洒在键盘上。",
   "pos": "动词"
+ },
+ {
+  "word": "reschedule",
+  "phonetic": "/ˌriːˈskedʒuːl/",
+  "zh": "重新安排（时间）",
+  "example": "I need to reschedule our meeting to Friday afternoon.",
+  "exampleZh": "我需要把我们的会议改到周五下午。",
+  "pos": "动词"
  }
 ];
 var DAILY5_SENTENCES = [
@@ -8899,6 +8907,24 @@ var DAILY5_SENTENCES = [
   "zh": "没事，那个不着急，慢慢来。",
   "scene": "社交",
   "tag": "回应"
+ },
+ {
+  "en": "Could you check the tracking number for me?",
+  "zh": "你能帮我查一下单号吗？",
+  "scene": "外贸物流",
+  "tag": "外贸物流"
+ },
+ {
+  "en": "I'm grabbing coffee, want anything?",
+  "zh": "我去买杯咖啡，你要点什么吗？",
+  "scene": "生活",
+  "tag": "生活"
+ },
+ {
+  "en": "My bad, I didn't see your message.",
+  "zh": "我的错，我没看到你的消息。",
+  "scene": "社交",
+  "tag": "社交"
  }
 ];
 var DAILY5_DIALOGUES = [
@@ -18400,6 +18426,26 @@ var DAILY5_PROMPTS = [
   "zh": "入职第一天，向同事自我介绍并说明自己负责哪块工作。",
   "en": "Hi, I'm new here and I'll be handling shipping documents.",
   "hint": "I'm new here 是新人自我介绍常用句；will be handling 用进行时表示今后负责的事项，语气比 will handle 更自然。"
+ },
+ {
+  "zh": "客户催问货物什么时候能到，你要回复一个大概时间",
+  "en": "Your shipment should arrive by the end of next week.",
+  "hint": "用 should 表示预计，by the end of 表示“在……结束前”，比 will 更委婉。"
+ },
+ {
+  "zh": "同事问你这批订单进展如何，你说还在等工厂确认",
+  "en": "We're still waiting for the factory to confirm the order.",
+  "hint": "wait for sb to do sth 表示等某人做某事；用现在进行时说明当前状态。"
+ },
+ {
+  "zh": "开会时需要打断别人，礼貌地说一句",
+  "en": "Sorry to jump in, but I have a quick question.",
+  "hint": "jump in 是口语里“插话”的地道说法；Sorry to... 开头能缓和语气。"
+ },
+ {
+  "zh": "向客户说明价格已含运费，但关税需要对方承担",
+  "en": "The price includes shipping, but duties are on your side.",
+  "hint": "be on your side 表示“由你方承担”，是商务沟通里的常用口语表达。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -20230,5 +20276,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "周末做晚饭",
   "text": "On Saturday evenings I like to cook something simple at home. I check the fridge first and see what needs to be used up. Tonight there is half a cabbage, some carrots, and a little chicken. I chop everything quickly and heat the oil in a big pan. The vegetables sizzle as they hit the pan, and the kitchen smells great. While it cooks, I set the table and rinse the rice. In about twenty minutes, dinner is ready, and I sit down with a smile."
+ },
+ {
+  "theme": "早晨通勤",
+  "text": "I left the house a little late this morning, so I had to hurry to the station. The platform was crowded, and I squeezed onto the first train that came. I found a spot near the door and held on to the pole. At the next stop, an older man got on and I gave him my seat. He smiled and said thank you. When I finally got off, I felt tired but glad I was on time."
+ },
+ {
+  "theme": "做晚饭",
+  "text": "When I got home, I opened the fridge and saw some chicken and a few vegetables. I cut them up and put the chicken in a pan with a little oil. While it was cooking, I boiled some rice and stirred the vegetables. The kitchen smelled really good, and my roommate came in to ask what I was making. We ate together and talked about our day. After dinner, I washed the dishes and cleaned the counter."
  }
 ];
