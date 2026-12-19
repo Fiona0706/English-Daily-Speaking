@@ -5310,6 +5310,22 @@ var DAILY5_WORDS = [
   "example": "I need to reschedule our meeting to Friday afternoon.",
   "exampleZh": "我需要把我们的会议改到周五下午。",
   "pos": "动词"
+ },
+ {
+  "word": "reorder",
+  "phonetic": "/ˌriːˈɔːrdər/",
+  "zh": "重新订购",
+  "example": "We need to reorder printer paper soon.",
+  "exampleZh": "我们很快需要重新订购打印纸。",
+  "pos": "动词"
+ },
+ {
+  "word": "give someone a hand",
+  "phonetic": "/ɡɪv ˈsʌmwʌn ə hænd/",
+  "zh": "帮某人一把",
+  "example": "Could you give me a hand with these bags?",
+  "exampleZh": "你能帮我拿一下这些袋子吗？",
+  "pos": "习语"
  }
 ];
 var DAILY5_SENTENCES = [
@@ -8925,6 +8941,12 @@ var DAILY5_SENTENCES = [
   "zh": "我的错，我没看到你的消息。",
   "scene": "社交",
   "tag": "社交"
+ },
+ {
+  "en": "Sorry, my bad. I'll fix it right away.",
+  "zh": "抱歉，是我的错。我马上改。",
+  "scene": "职场",
+  "tag": "道歉补救"
  }
 ];
 var DAILY5_DIALOGUES = [
@@ -18446,6 +18468,31 @@ var DAILY5_PROMPTS = [
   "zh": "向客户说明价格已含运费，但关税需要对方承担",
   "en": "The price includes shipping, but duties are on your side.",
   "hint": "be on your side 表示“由你方承担”，是商务沟通里的常用口语表达。"
+ },
+ {
+  "zh": "客户催问货物什么时候能到港，你想请他再等两天。",
+  "en": "Could you give us two more days for the shipment?",
+  "hint": "用 Could you give us... 礼貌请求；shipment 指一批货，for 表示等多久。"
+ },
+ {
+  "zh": "你跟同事说，这批货的发票金额写错了，需要重开。",
+  "en": "The invoice amount is wrong, so we need to reissue it.",
+  "hint": "reissue 是“重开”；so 引出结果，语气自然，不用 therefore。"
+ },
+ {
+  "zh": "留学生问房东，能不能把房租推迟到这个月15号交。",
+  "en": "Would it be possible to pay rent by the 15th?",
+  "hint": "Would it be possible to... 比 Can I... 更客气；by 表示“不迟于”。"
+ },
+ {
+  "zh": "你在会上说，这个方案下周前必须定下来，不然赶不上交期。",
+  "en": "We need to lock in the plan by next week.",
+  "hint": "lock in 口语中表示“敲定”；by next week 指“最晚下周”。"
+ },
+ {
+  "zh": "同事帮了你一个大忙，你想说：下次吃饭我请。",
+  "en": "Thanks a lot, lunch is on me next time.",
+  "hint": "is on me 表示“我请客”；next time 放句尾更口语。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -20284,5 +20331,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "做晚饭",
   "text": "When I got home, I opened the fridge and saw some chicken and a few vegetables. I cut them up and put the chicken in a pan with a little oil. While it was cooking, I boiled some rice and stirred the vegetables. The kitchen smelled really good, and my roommate came in to ask what I was making. We ate together and talked about our day. After dinner, I washed the dishes and cleaned the counter."
+ },
+ {
+  "theme": "早晨通勤",
+  "text": "I usually leave home at seven thirty, so I can catch the earlier bus. Today it was raining, and the street was crowded with people holding umbrellas. I stood near the door and checked my phone while the bus moved slowly through traffic. At the next stop, an old man got on and looked for a seat, so I gave him mine. He smiled and said thank you, and we talked about the weather for a few minutes. When I got off, the rain had almost stopped, and I walked to the office feeling calm and awake."
+ },
+ {
+  "theme": "做晚饭",
+  "text": "After work, I stopped at the market and bought some tomatoes, eggs, and fresh noodles. Back in the kitchen, I washed the vegetables and cut them into small pieces. I heated the pan, added a little oil, and cooked the eggs first. Then I put in the tomatoes and stirred them until they were soft. While the noodles were boiling, I set the table and poured a glass of water. When everything was ready, I sat down and ate slowly. The meal was simple, but it tasted good after a long day."
  }
 ];
