@@ -8947,6 +8947,12 @@ var DAILY5_SENTENCES = [
   "zh": "抱歉，是我的错。我马上改。",
   "scene": "职场",
   "tag": "道歉补救"
+ },
+ {
+  "en": "That works for me, I'm totally free.",
+  "zh": "我这边可以，我完全有空。",
+  "scene": "社交",
+  "tag": "社交"
  }
 ];
 var DAILY5_DIALOGUES = [
@@ -14091,6 +14097,54 @@ var DAILY5_DIALOGUES = [
     "collect": false
    }
   ]
+ },
+ {
+  "theme": "向经理请年假",
+  "level": "高级",
+  "lines": [
+   {
+    "role": "员工",
+    "en": "Do you have a minute? I'd like to talk to you about taking some annual leave next month.",
+    "zh": "您有空吗？我想跟您谈谈下个月请年假的事。",
+    "collect": false
+   },
+   {
+    "role": "经理",
+    "en": "Sure, come in. When exactly were you thinking of going?",
+    "zh": "当然，进来吧。你具体打算什么时候休？",
+    "collect": false
+   },
+   {
+    "role": "员工",
+    "en": "I was hoping to take the second week of June, from the 8th to the 14th.",
+    "zh": "我想请六月的第二周，从8号到14号。",
+    "collect": false
+   },
+   {
+    "role": "经理",
+    "en": "That might be tricky since the product launch is scheduled for the 10th. Can you push it back a week?",
+    "zh": "这可能有点难，因为产品发布定在10号。你能往后推一周吗？",
+    "collect": false
+   },
+   {
+    "role": "员工",
+    "en": "I could, but I've already booked my flights. Would it help if I handed over my tasks to Tom before I leave?",
+    "zh": "可以是可以，但我已经订好机票了。如果我在走之前把工作交给汤姆，会有帮助吗？",
+    "collect": false
+   },
+   {
+    "role": "经理",
+    "en": "That would work. Just make sure he's fully briefed and send me a quick handover note.",
+    "zh": "那样可以。只要确保他完全了解情况，并给我发一份简短的交接说明就行。",
+    "collect": false
+   },
+   {
+    "role": "员工",
+    "en": "No problem. I'll set up a meeting with him this week and email you the details.",
+    "zh": "没问题。我这周会和他约个会，然后把细节发邮件给您。",
+    "collect": false
+   }
+  ]
  }
 ];
 var DAILY5_PROMPTS = [
@@ -18493,6 +18547,31 @@ var DAILY5_PROMPTS = [
   "zh": "同事帮了你一个大忙，你想说：下次吃饭我请。",
   "en": "Thanks a lot, lunch is on me next time.",
   "hint": "is on me 表示“我请客”；next time 放句尾更口语。"
+ },
+ {
+  "zh": "客户催单，你想确认货物能否按期装船。",
+  "en": "Can you confirm the cargo will be loaded on schedule?",
+  "hint": "confirm 后接 that 从句时常省略 that；on schedule 表示“按计划、按期”。"
+ },
+ {
+  "zh": "你发现提单上的收货人名称写错了，请货代尽快改单。",
+  "en": "The consignee's name on the bill is wrong—please fix it.",
+  "hint": "用破折号引出请求，比 and 更口语自然；fix 在美式口语中可泛指“改、修正”。"
+ },
+ {
+  "zh": "同事把会议时间提前了，你想说自己恐怕赶不上。",
+  "en": "I'm afraid I won't make it to the meeting.",
+  "hint": "make it to + 地点/活动是地道的“赶到、参加得了”；won't 表将来的推测。"
+ },
+ {
+  "zh": "留学生交作业前一晚发现引用的资料没保存，你在室友面前感叹。",
+  "en": "The sources I cited are gone—I have to redo it.",
+  "hint": "be gone 表示“不见了、没了”，比 lost 更口语；redo 表示“重做”。"
+ },
+ {
+  "zh": "货代来电说船期延误，你想问大概要晚多久。",
+  "en": "How long is the delay going to be?",
+  "hint": "How long 后面接 be going to be，用来问延误的时长；is the delay 是主语。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -20339,5 +20418,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "做晚饭",
   "text": "After work, I stopped at the market and bought some tomatoes, eggs, and fresh noodles. Back in the kitchen, I washed the vegetables and cut them into small pieces. I heated the pan, added a little oil, and cooked the eggs first. Then I put in the tomatoes and stirred them until they were soft. While the noodles were boiling, I set the table and poured a glass of water. When everything was ready, I sat down and ate slowly. The meal was simple, but it tasted good after a long day."
+ },
+ {
+  "theme": "早高峰通勤",
+  "text": "I usually leave home at seven thirty so I can catch the subway before it gets too crowded. This morning it was raining, so everyone was moving slowly and the platform was packed. I squeezed onto the train and found a spot near the door. A woman next to me was balancing her coffee and her laptop bag at the same time. When we reached the city center, half the carriage got off at once. I stepped out, walked up the stairs, and checked my watch. I still had ten minutes before my first meeting."
+ },
+ {
+  "theme": "做晚饭",
+  "text": "I decided to cook dinner at home tonight instead of ordering takeout again. I washed some vegetables, chopped them roughly, and heated oil in a pan. While the garlic was sizzling, I added the vegetables and stirred them quickly so they would not burn. Then I poured in a little soy sauce and tasted it. It needed more salt, so I added a pinch and turned down the heat. The rice was ready, and the kitchen smelled amazing. I sat down, took one bite, and knew it was worth the effort."
  }
 ];
