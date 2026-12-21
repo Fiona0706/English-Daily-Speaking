@@ -5326,6 +5326,14 @@ var DAILY5_WORDS = [
   "example": "Could you give me a hand with these bags?",
   "exampleZh": "你能帮我拿一下这些袋子吗？",
   "pos": "习语"
+ },
+ {
+  "word": "swap",
+  "phonetic": "/swɑːp/",
+  "zh": "交换；调换",
+  "example": "Let's swap seats so you can see better.",
+  "exampleZh": "我们换一下座位吧，这样你能看得更清楚。",
+  "pos": "动词"
  }
 ];
 var DAILY5_SENTENCES = [
@@ -8951,6 +8959,24 @@ var DAILY5_SENTENCES = [
  {
   "en": "That works for me, I'm totally free.",
   "zh": "我这边可以，我完全有空。",
+  "scene": "社交",
+  "tag": "社交"
+ },
+ {
+  "en": "That place is packed on weekends.",
+  "zh": "那地方周末人特别多。",
+  "scene": "社交",
+  "tag": "社交"
+ },
+ {
+  "en": "Can you confirm the shipping address?",
+  "zh": "你能确认一下收货地址吗？",
+  "scene": "外贸物流",
+  "tag": "外贸物流"
+ },
+ {
+  "en": "Do you mind if I grab a seat?",
+  "zh": "介意我坐这儿吗？",
   "scene": "社交",
   "tag": "社交"
  }
@@ -18572,6 +18598,31 @@ var DAILY5_PROMPTS = [
   "zh": "货代来电说船期延误，你想问大概要晚多久。",
   "en": "How long is the delay going to be?",
   "hint": "How long 后面接 be going to be，用来问延误的时长；is the delay 是主语。"
+ },
+ {
+  "zh": "客户催你确认装运日期，你在邮件里回复说需要再核对一下船期。",
+  "en": "Let me double-check the sailing schedule and get back to you.",
+  "hint": "“get back to you”是口语中“稍后回复你”的地道说法；double-check 表示“再核对一遍”，比 check again 更自然。"
+ },
+ {
+  "zh": "同事问你货物为什么延误，你解释说因为海关查验耽误了两天。",
+  "en": "It got held up at customs for two days.",
+  "hint": "被动语态 got held up 表示“被耽搁/卡住”，常见于物流场景；for two days 表示持续时长，用 for。"
+ },
+ {
+  "zh": "你在团队会议上提出，这批货最好走空运，虽然成本高一些。",
+  "en": "I'd suggest shipping this batch by air, even if it costs more.",
+  "hint": "“I'd suggest + doing”是提建议的礼貌表达；even if 引导让步状语从句，表示“即使”。"
+ },
+ {
+  "zh": "你在国外租房，房东说押金会在退房后一周内退还。",
+  "en": "The deposit will be refunded within a week after you move out.",
+  "hint": "被动语态 will be refunded 用于正式说明；within a week 表示“一周之内”，注意与 in a week 的区别。"
+ },
+ {
+  "zh": "你在小组作业中和队友分工，说明自己负责数据部分，对方负责报告撰写。",
+  "en": "I'll take care of the data, and you can handle the write-up.",
+  "hint": "take care of 和 handle 都可表示“负责处理”，口语中常并列使用以避免重复；write-up 指“书面报告”。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -20426,5 +20477,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "做晚饭",
   "text": "I decided to cook dinner at home tonight instead of ordering takeout again. I washed some vegetables, chopped them roughly, and heated oil in a pan. While the garlic was sizzling, I added the vegetables and stirred them quickly so they would not burn. Then I poured in a little soy sauce and tasted it. It needed more salt, so I added a pinch and turned down the heat. The rice was ready, and the kitchen smelled amazing. I sat down, took one bite, and knew it was worth the effort."
+ },
+ {
+  "theme": "早晨通勤",
+  "text": "I stepped out of the door at seven sharp, and the air was still cool. The bus was late again, so I walked to the station instead. On the platform, a man was reading a newspaper and drinking coffee from a paper cup. When the train arrived, I found a seat by the window and put in my headphones. The ride took about twenty minutes, and I watched the streets slide past. By the time I got off, the city was fully awake. I grabbed a sandwich at the corner shop and headed into the office."
+ },
+ {
+  "theme": "做晚饭",
+  "text": "I got home around six and started dinner right away. First I chopped some onions and garlic, and the kitchen smelled great within minutes. Then I heated the pan and added the chicken, turning it until it was golden on both sides. While that cooked, I boiled some water for pasta. My roommate came in and set the table without being asked. We ate at the small table by the window and talked about our day. Afterwards, I washed the dishes and made myself a cup of tea."
  }
 ];
