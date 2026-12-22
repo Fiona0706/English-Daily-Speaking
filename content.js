@@ -8979,6 +8979,30 @@ var DAILY5_SENTENCES = [
   "zh": "介意我坐这儿吗？",
   "scene": "社交",
   "tag": "社交"
+ },
+ {
+  "en": "I'm running a little late, sorry.",
+  "zh": "我要迟到一会儿，抱歉。",
+  "scene": "生活",
+  "tag": "迟到"
+ },
+ {
+  "en": "Mind if I grab this seat?",
+  "zh": "介意我坐这个位子吗？",
+  "scene": "社交",
+  "tag": "请求许可"
+ },
+ {
+  "en": "Let's circle back on that tomorrow.",
+  "zh": "我们明天再回头谈这个。",
+  "scene": "职场",
+  "tag": "会议"
+ },
+ {
+  "en": "I could really use a coffee right now.",
+  "zh": "我现在真需要来杯咖啡。",
+  "scene": "生活",
+  "tag": "日常"
  }
 ];
 var DAILY5_DIALOGUES = [
@@ -14171,6 +14195,60 @@ var DAILY5_DIALOGUES = [
     "collect": false
    }
   ]
+ },
+ {
+  "theme": "向主管请假",
+  "level": "高级",
+  "lines": [
+   {
+    "role": "员工",
+    "en": "Hi, Sarah. Do you have a minute? I need to talk to you about taking some time off.",
+    "zh": "你好，莎拉。你有空吗？我想跟你谈谈请假的事。",
+    "collect": false
+   },
+   {
+    "role": "主管",
+    "en": "Sure, come in. What's going on?",
+    "zh": "当然，进来吧。怎么了？",
+    "collect": false
+   },
+   {
+    "role": "员工",
+    "en": "My father's having surgery next week, so I'd like to take Thursday and Friday off to be with my family.",
+    "zh": "我父亲下周要做手术，所以我想周四和周五请假，陪陪家人。",
+    "collect": false
+   },
+   {
+    "role": "主管",
+    "en": "I'm sorry to hear that. Of course you should be there. Have you thought about who'll cover your tasks?",
+    "zh": "听到这个消息很难过。你当然应该去。你想好谁来接手你的工作了吗？",
+    "collect": false
+   },
+   {
+    "role": "员工",
+    "en": "Yes, I've already briefed Tom, and he's agreed to handle the client calls while I'm away.",
+    "zh": "想好了，我已经跟汤姆交接过了，他同意我不在的时候负责客户电话。",
+    "collect": false
+   },
+   {
+    "role": "主管",
+    "en": "That sounds fine. Just make sure you set an out-of-office reply before you leave.",
+    "zh": "听起来没问题。记得走之前设置好自动回复。",
+    "collect": false
+   },
+   {
+    "role": "员工",
+    "en": "Will do. Thanks for being so understanding.",
+    "zh": "好的。谢谢你这么理解。",
+    "collect": false
+   },
+   {
+    "role": "主管",
+    "en": "No problem. Take care of your dad, and let me know if you need more time.",
+    "zh": "不客气。照顾好你父亲，如果需要更多时间就告诉我。",
+    "collect": false
+   }
+  ]
  }
 ];
 var DAILY5_PROMPTS = [
@@ -18623,6 +18701,31 @@ var DAILY5_PROMPTS = [
   "zh": "你在小组作业中和队友分工，说明自己负责数据部分，对方负责报告撰写。",
   "en": "I'll take care of the data, and you can handle the write-up.",
   "hint": "take care of 和 handle 都可表示“负责处理”，口语中常并列使用以避免重复；write-up 指“书面报告”。"
+ },
+ {
+  "zh": "客户催问货物什么时候能到，你要回复一个预计时间。",
+  "en": "Your shipment should arrive by Friday afternoon.",
+  "hint": "用 should arrive by + 时间表示预计到达；by 指“不晚于”，比 in 更明确。"
+ },
+ {
+  "zh": "同事请你帮忙改一份报价单，但你今天实在抽不出时间。",
+  "en": "I'd love to help, but I'm swamped today.",
+  "hint": "swamped 是口语化的“忙得不可开交”；先肯定再转折，语气更礼貌。"
+ },
+ {
+  "zh": "你刚搬到新城市留学，想问房东附近有没有超市。",
+  "en": "Is there a grocery store near my place?",
+  "hint": "near my place 是地道口语，比 near my home 更自然；Is there 用于询问是否存在。"
+ },
+ {
+  "zh": "供应商说原材料涨价了，你想请对方解释具体涨了多少。",
+  "en": "Could you break down the price increase for me?",
+  "hint": "break down 表示“逐项说明/拆解”；Could you 比 Can you 更客气。"
+ },
+ {
+  "zh": "会议上你的方案被否决，你希望对方说明顾虑在哪里。",
+  "en": "What exactly are your concerns with my proposal?",
+  "hint": "concerns with 指“对……的顾虑”；疑问词后加 exactly 可强调追问具体原因。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -20485,5 +20588,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "做晚饭",
   "text": "I got home around six and started dinner right away. First I chopped some onions and garlic, and the kitchen smelled great within minutes. Then I heated the pan and added the chicken, turning it until it was golden on both sides. While that cooked, I boiled some water for pasta. My roommate came in and set the table without being asked. We ate at the small table by the window and talked about our day. Afterwards, I washed the dishes and made myself a cup of tea."
+ },
+ {
+  "theme": "早晨通勤",
+  "text": "I usually leave the house at seven thirty, right after I finish my coffee. The bus stop is only a two-minute walk, but the morning crowd makes it feel longer. Today the bus was late again, so I stood there checking my phone and watching the traffic go by. When it finally arrived, I found a seat near the window and put on my headphones. The ride takes about twenty minutes, and I like to listen to a podcast to wake up. By the time I get off, I feel ready for the day."
+ },
+ {
+  "theme": "做晚饭",
+  "text": "Last night I decided to cook dinner instead of ordering takeout. I chopped some onions and garlic first, then heated oil in a large pan. The onions smelled amazing as they started to turn golden. I added tomatoes, a little salt, and some herbs, and let everything simmer for a few minutes. Meanwhile, I boiled water for pasta and set the table. When the sauce was ready, I tasted it and added a bit more pepper. Dinner was simple, but it tasted much better than anything I could have ordered."
  }
 ];
