@@ -5334,6 +5334,14 @@ var DAILY5_WORDS = [
   "example": "Let's swap seats so you can see better.",
   "exampleZh": "我们换一下座位吧，这样你能看得更清楚。",
   "pos": "动词"
+ },
+ {
+  "word": "randomly",
+  "phonetic": "/ˈrændəmli/",
+  "zh": "随机地；随意地",
+  "example": "She randomly picked a movie to watch tonight.",
+  "exampleZh": "她今晚随意挑了一部电影来看。",
+  "pos": "副词"
  }
 ];
 var DAILY5_SENTENCES = [
@@ -9003,6 +9011,24 @@ var DAILY5_SENTENCES = [
   "zh": "我现在真需要来杯咖啡。",
   "scene": "生活",
   "tag": "日常"
+ },
+ {
+  "en": "We're still waiting on the tracking number.",
+  "zh": "我们还在等物流单号。",
+  "scene": "外贸物流",
+  "tag": "物流跟进"
+ },
+ {
+  "en": "Can you double-check that before we send it?",
+  "zh": "我们发出去之前你能再核对一下吗？",
+  "scene": "职场",
+  "tag": "工作确认"
+ },
+ {
+  "en": "Let me circle back with you tomorrow.",
+  "zh": "我明天再跟你联系。",
+  "scene": "职场",
+  "tag": "跟进沟通"
  }
 ];
 var DAILY5_DIALOGUES = [
@@ -18726,6 +18752,31 @@ var DAILY5_PROMPTS = [
   "zh": "会议上你的方案被否决，你希望对方说明顾虑在哪里。",
   "en": "What exactly are your concerns with my proposal?",
   "hint": "concerns with 指“对……的顾虑”；疑问词后加 exactly 可强调追问具体原因。"
+ },
+ {
+  "zh": "客户催货，你要回复这批货预计周五到港。",
+  "en": "This shipment should hit the port by Friday.",
+  "hint": "“hit the port”是地道的“到港”说法；by Friday 表示“最晚周五”，比 on Friday 更符合预计时间。"
+ },
+ {
+  "zh": "同事问你报价为什么还没发出去，你解释说在等供应商确认运费。",
+  "en": "I'm still waiting on the supplier to confirm the freight.",
+  "hint": "wait on sb. to do 是美式口语中常用的“等某人做某事”；freight 指运费。"
+ },
+ {
+  "zh": "你在给客户的邮件里说明，因为港口拥堵，船期会推迟一周。",
+  "en": "The sailing got pushed back a week due to port congestion.",
+  "hint": "get pushed back 表示“被推迟”；due to 后接名词，正式邮件里比 because of 更书面。"
+ },
+ {
+  "zh": "部门会议上，领导让你跟进这个新客户的订单进度。",
+  "en": "Can you follow up on the new client's order status?",
+  "hint": "follow up on sth. 是“跟进某事”的固定搭配，后面要接 on。"
+ },
+ {
+  "zh": "你在留学生活中跟房东说，热水器坏了需要尽快修。",
+  "en": "The water heater's broken—could you get it fixed ASAP?",
+  "hint": "get sth. fixed 是“请人修好某物”的使役结构；ASAP 在口语中表示“尽快”，书面场合可写 as soon as possible。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -20596,5 +20647,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "做晚饭",
   "text": "Last night I decided to cook dinner instead of ordering takeout. I chopped some onions and garlic first, then heated oil in a large pan. The onions smelled amazing as they started to turn golden. I added tomatoes, a little salt, and some herbs, and let everything simmer for a few minutes. Meanwhile, I boiled water for pasta and set the table. When the sauce was ready, I tasted it and added a bit more pepper. Dinner was simple, but it tasted much better than anything I could have ordered."
+ },
+ {
+  "theme": "早高峰通勤",
+  "text": "I left the house a few minutes late this morning, so I knew I had to hurry. The bus was already packed when it pulled up, and I squeezed in near the door. Two stops later, the traffic slowed to a crawl because of an accident ahead. I checked the time on my phone and felt a little nervous. Luckily, the road cleared just in time, and I made it to the office with a minute to spare. I grabbed a coffee on the way in and took a deep breath. The day had barely started, but I already felt like I had run a race."
+ },
+ {
+  "theme": "周末做饭",
+  "text": "On Saturday evening, I decided to cook dinner for my roommate. I chopped some vegetables, heated the pan, and added a little oil. The kitchen smelled great as the onions started to turn golden. I stirred the sauce, tasted it, and added just a pinch of salt. My roommate walked in and asked if she could help, so I handed her the salad bowl. We set the table together and sat down to eat. The food turned out better than I expected, and we talked for hours."
  }
 ];
