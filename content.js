@@ -9029,6 +9029,18 @@ var DAILY5_SENTENCES = [
   "zh": "我明天再跟你联系。",
   "scene": "职场",
   "tag": "跟进沟通"
+ },
+ {
+  "en": "Do you want to grab a bite?",
+  "zh": "你想随便吃点东西吗？",
+  "scene": "社交",
+  "tag": "社交"
+ },
+ {
+  "en": "Let's circle back on that after lunch.",
+  "zh": "我们午饭后再说那件事吧。",
+  "scene": "职场",
+  "tag": "职场"
  }
 ];
 var DAILY5_DIALOGUES = [
@@ -14275,6 +14287,114 @@ var DAILY5_DIALOGUES = [
     "collect": false
    }
   ]
+ },
+ {
+  "theme": "退换衣服",
+  "level": "中级",
+  "lines": [
+   {
+    "role": "顾客",
+    "en": "Excuse me, I bought this jacket here, but the zipper keeps getting stuck.",
+    "zh": "打扰一下，我在这买的这件夹克，拉链老是卡住。",
+    "collect": false
+   },
+   {
+    "role": "店员",
+    "en": "Oh, I'm sorry about that. Do you have the receipt with you?",
+    "zh": "哦，很抱歉。您带收据了吗？",
+    "collect": false
+   },
+   {
+    "role": "顾客",
+    "en": "Yes, I do. I got it two days ago, and I've only worn it once.",
+    "zh": "带了。我两天前买的，只穿过一次。",
+    "collect": false
+   },
+   {
+    "role": "店员",
+    "en": "Let me take a look at it. Hmm, I can see the problem. Would you like to exchange it or get a refund?",
+    "zh": "我看看。嗯，我看到问题了。您想换一件还是退款？",
+    "collect": false
+   },
+   {
+    "role": "顾客",
+    "en": "I'd prefer to exchange it for the same one in a larger size, if you have one in stock.",
+    "zh": "如果有货，我更想换一件同款大一号的。",
+    "collect": false
+   },
+   {
+    "role": "店员",
+    "en": "Let me check the back real quick. Yes, we have one medium left. Would you like me to get it?",
+    "zh": "我去后面快速查一下。有的，还剩一件中号。要给您拿吗？",
+    "collect": false
+   },
+   {
+    "role": "顾客",
+    "en": "That'd be great. I appreciate the help.",
+    "zh": "那太好了。谢谢你的帮忙。",
+    "collect": false
+   },
+   {
+    "role": "店员",
+    "en": "No problem. Please wait a moment and I'll try the zipper before you go.",
+    "zh": "没问题。请稍等一下，走之前我帮您试一下拉链。",
+    "collect": false
+   }
+  ]
+ },
+ {
+  "theme": "向经理请年假并协调项目交接",
+  "level": "高级",
+  "lines": [
+   {
+    "role": "员工",
+    "en": "Do you have a minute? I'd like to discuss my annual leave request for next month.",
+    "zh": "您有空吗？我想谈谈我下个月的年假申请。",
+    "collect": false
+   },
+   {
+    "role": "经理",
+    "en": "Sure, come on in. I saw the request in the system. What are you thinking in terms of coverage?",
+    "zh": "当然，进来吧。我在系统里看到申请了。交接方面你是怎么考虑的？",
+    "collect": false
+   },
+   {
+    "role": "员工",
+    "en": "I've asked Rachel to handle the client calls, and I'll put together a detailed handover document before I go.",
+    "zh": "我已经请瑞秋负责客户电话，我也会在走之前整理一份详细的交接文档。",
+    "collect": false
+   },
+   {
+    "role": "经理",
+    "en": "That's good, but she's already covering Tom's accounts while he's on medical leave. Can we spread the workload a bit?",
+    "zh": "不错，但她已经在替休病假的汤姆跟进客户了。我们能不能把工作量分散一点？",
+    "collect": false
+   },
+   {
+    "role": "员工",
+    "en": "Fair point. I could move the routine reporting to Mark and keep Rachel only on the urgent client issues.",
+    "zh": "有道理。我可以把常规报表交给马克，让瑞秋只处理紧急的客户问题。",
+    "collect": false
+   },
+   {
+    "role": "经理",
+    "en": "That sounds more manageable. One more thing—would you be reachable for anything really urgent?",
+    "zh": "这样更可行。还有一件事——如果真有什么紧急情况，能联系到你吗？",
+    "collect": false
+   },
+   {
+    "role": "员工",
+    "en": "I'd prefer to stay offline, but I can check my email every other day and step in only if something can't wait.",
+    "zh": "我更希望完全离线，但我可以每隔一天查一次邮件，只在事情实在等不了时介入。",
+    "collect": false
+   },
+   {
+    "role": "经理",
+    "en": "That works for me. Send me the revised handover plan by Friday, and I'll approve the request.",
+    "zh": "这样可以。周五前把修订后的交接计划发给我，我就批准申请。",
+    "collect": false
+   }
+  ]
  }
 ];
 var DAILY5_PROMPTS = [
@@ -18777,6 +18897,26 @@ var DAILY5_PROMPTS = [
   "zh": "你在留学生活中跟房东说，热水器坏了需要尽快修。",
   "en": "The water heater's broken—could you get it fixed ASAP?",
   "hint": "get sth. fixed 是“请人修好某物”的使役结构；ASAP 在口语中表示“尽快”，书面场合可写 as soon as possible。"
+ },
+ {
+  "zh": "同事请你帮忙核对提单上的收货人信息，你发现拼写有误。",
+  "en": "I spotted a typo in the consignee's name.",
+  "hint": "spot 比 find 更口语化，表示“注意到”；typo 是拼写错误的常用口语词。"
+ },
+ {
+  "zh": "留学期间小组作业分工，你主动提出负责做 PPT。",
+  "en": "I'll take care of the slides for our group project.",
+  "hint": "take care of 表示“负责处理”，比 be responsible for 更自然；slides 指演示文稿页面。"
+ },
+ {
+  "zh": "开会时你想打断对方插一句，礼貌地说自己有个补充。",
+  "en": "Sorry to jump in, but I have one more point.",
+  "hint": "jump in 是“插话”的地道说法；but 后接补充内容，语气礼貌不生硬。"
+ },
+ {
+  "zh": "你在电话里跟货代确认运费，对方报价比你预期的贵。",
+  "en": "That's a bit higher than I expected.",
+  "hint": "a bit 缓和语气，避免显得太直接；than 后接 I expected 表示“比预想的”。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -20655,5 +20795,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "周末做饭",
   "text": "On Saturday evening, I decided to cook dinner for my roommate. I chopped some vegetables, heated the pan, and added a little oil. The kitchen smelled great as the onions started to turn golden. I stirred the sauce, tasted it, and added just a pinch of salt. My roommate walked in and asked if she could help, so I handed her the salad bowl. We set the table together and sat down to eat. The food turned out better than I expected, and we talked for hours."
+ },
+ {
+  "theme": "早晨通勤",
+  "text": "I usually leave home at seven thirty to catch the bus. This morning it was raining, so the streets were really crowded. I stood near the door and listened to a podcast while we moved slowly. At one stop, an old man got on with two heavy bags, and a girl gave up her seat right away. I got off at the central station and walked two blocks to the office. By the time I sat down, I was a little tired, but ready to start the day."
+ },
+ {
+  "theme": "下班后做晚饭",
+  "text": "After work, I stopped by the market to buy some vegetables and chicken. When I got home, I washed the rice and put it in the cooker first. Then I cut the chicken into small pieces and fried it with garlic and peppers. The kitchen smelled amazing, and I was already hungry. While everything was cooking, I set the table and poured a glass of cold water. Dinner was simple but really satisfying. I cleaned up the dishes quickly and sat down to relax."
  }
 ];
