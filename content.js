@@ -9041,6 +9041,18 @@ var DAILY5_SENTENCES = [
   "zh": "我们午饭后再说那件事吧。",
   "scene": "职场",
   "tag": "职场"
+ },
+ {
+  "en": "You're not going to believe what happened.",
+  "zh": "你绝对想不到发生了什么。",
+  "scene": "社交",
+  "tag": "闲聊"
+ },
+ {
+  "en": "Can you cover for me real quick?",
+  "zh": "你能快速帮我顶一下吗？",
+  "scene": "职场",
+  "tag": "协作"
  }
 ];
 var DAILY5_DIALOGUES = [
@@ -18917,6 +18929,21 @@ var DAILY5_PROMPTS = [
   "zh": "你在电话里跟货代确认运费，对方报价比你预期的贵。",
   "en": "That's a bit higher than I expected.",
   "hint": "a bit 缓和语气，避免显得太直接；than 后接 I expected 表示“比预想的”。"
+ },
+ {
+  "zh": "货代通知你船期延误一周，你需要向客户解释并致歉。",
+  "en": "Sorry, the shipment is delayed by a week due to port congestion.",
+  "hint": "be delayed by + 时间，表示延误多久；due to 引出原因，外贸邮件常用。"
+ },
+ {
+  "zh": "老板临时让你在下午会议前把报价单整理好发给他。",
+  "en": "Could you have the quotation ready before the meeting this afternoon?",
+  "hint": "have sth ready 表示“把某物准备好”；before the meeting 作时间状语，语序放句末。"
+ },
+ {
+  "zh": "你在留学生群里问哪里能买到便宜又新的二手自行车。",
+  "en": "Does anyone know where I can get a used bike for cheap?",
+  "hint": "used bike 是美式说法（英式常用 second-hand）；for cheap 口语中表示“以便宜价格”。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -20803,5 +20830,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "下班后做晚饭",
   "text": "After work, I stopped by the market to buy some vegetables and chicken. When I got home, I washed the rice and put it in the cooker first. Then I cut the chicken into small pieces and fried it with garlic and peppers. The kitchen smelled amazing, and I was already hungry. While everything was cooking, I set the table and poured a glass of cold water. Dinner was simple but really satisfying. I cleaned up the dishes quickly and sat down to relax."
+ },
+ {
+  "theme": "早晨通勤",
+  "text": "I usually leave home at seven thirty, just before the streets get busy. The walk to the station takes about ten minutes, and I always stop for a coffee on the way. The train is crowded at this hour, so I stand near the door and listen to a podcast. Once I get off, I have five minutes to walk to the office. Most mornings are pretty routine, but I don't mind it. It gives me a quiet moment before the day really starts."
+ },
+ {
+  "theme": "周末做晚饭",
+  "text": "On Saturday evenings, I like to cook something simple for my family. I chop the vegetables first, then heat some oil in a large pan. While the onions soften, I boil the pasta and set the table. My daughter usually helps by washing the lettuce and cutting the bread. We talk about our week and laugh at small things. When everything is ready, we sit down together and eat slowly. It isn't fancy food, but it feels like the best part of the weekend."
  }
 ];
