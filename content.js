@@ -9053,6 +9053,12 @@ var DAILY5_SENTENCES = [
   "zh": "你能快速帮我顶一下吗？",
   "scene": "职场",
   "tag": "协作"
+ },
+ {
+  "en": "The tracking number hasn't updated in three days.",
+  "zh": "快递单号三天没更新了。",
+  "scene": "外贸物流",
+  "tag": "外贸物流"
  }
 ];
 var DAILY5_DIALOGUES = [
@@ -18944,6 +18950,31 @@ var DAILY5_PROMPTS = [
   "zh": "你在留学生群里问哪里能买到便宜又新的二手自行车。",
   "en": "Does anyone know where I can get a used bike for cheap?",
   "hint": "used bike 是美式说法（英式常用 second-hand）；for cheap 口语中表示“以便宜价格”。"
+ },
+ {
+  "zh": "客户催货，你想告诉他货物已经在港等待装船，预计周四出发。",
+  "en": "Your cargo is at the port and should sail Thursday.",
+  "hint": "用现在进行/状态描述货物在港，“should”表示预计，比 will 更口语、更留余地。"
+ },
+ {
+  "zh": "同事问你报价单什么时候能发，你说今天下午之前一定发过去。",
+  "en": "I'll get the quote over to you by this afternoon.",
+  "hint": "“get sth over to sb”是商务口语中“把某物发给某人”的地道说法；“by + 时间”表示不迟于。"
+ },
+ {
+  "zh": "运输延误了，你想向客户道歉并说明原因是港口拥堵。",
+  "en": "Sorry for the delay—the port's been backed up.",
+  "hint": "破折号后补充原因；“be backed up”指港口/交通拥堵、积压，比 crowded 更地道。"
+ },
+ {
+  "zh": "你在留学生活中想约室友一起去超市，问对方几点方便。",
+  "en": "Want to hit the grocery store with me? What time works?",
+  "hint": "“hit the store”是口语“去商店”；“What time works (for you)?”是约时间的地道问法。"
+ },
+ {
+  "zh": "开会时你想确认对方是否收到你昨天发的邮件。",
+  "en": "Did you get a chance to look at my email?",
+  "hint": "“get a chance to do”是委婉询问“有没有机会/来得及做”；用过去时 did 询问已发生的动作。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -20838,5 +20869,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "周末做晚饭",
   "text": "On Saturday evenings, I like to cook something simple for my family. I chop the vegetables first, then heat some oil in a large pan. While the onions soften, I boil the pasta and set the table. My daughter usually helps by washing the lettuce and cutting the bread. We talk about our week and laugh at small things. When everything is ready, we sit down together and eat slowly. It isn't fancy food, but it feels like the best part of the weekend."
+ },
+ {
+  "theme": "早高峰通勤",
+  "text": "The bus was late again, so I had to run for the train. By the time I got to the platform, the doors were already closing. I squeezed in just as the bell rang, and a kind woman moved her bag so I could stand. The carriage was packed, but nobody seemed to mind. I put in my earphones and listened to a short podcast about cooking. It made the twenty-minute ride feel much shorter. When I got off, I noticed the sky had cleared up, and I felt ready for the day."
+ },
+ {
+  "theme": "周末做饭",
+  "text": "I decided to cook dinner for my family on Sunday. I started by chopping onions and garlic, which always makes me cry a little. Then I fried them in olive oil until the kitchen smelled wonderful. I added tomatoes, some herbs, and a splash of water, and let the sauce simmer for ten minutes. Meanwhile, I boiled the pasta and set the table. When everyone sat down, they said it was the best meal of the week. I just smiled and asked if anyone wanted seconds."
  }
 ];
