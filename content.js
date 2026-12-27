@@ -9059,6 +9059,18 @@ var DAILY5_SENTENCES = [
   "zh": "快递单号三天没更新了。",
   "scene": "外贸物流",
   "tag": "外贸物流"
+ },
+ {
+  "en": "I'll loop you in on that email.",
+  "zh": "我把你抄进那封邮件里。",
+  "scene": "职场",
+  "tag": "职场"
+ },
+ {
+  "en": "Sounds good, I'm on board with that.",
+  "zh": "听着不错，我同意。",
+  "scene": "职场",
+  "tag": "职场"
  }
 ];
 var DAILY5_DIALOGUES = [
@@ -18975,6 +18987,31 @@ var DAILY5_PROMPTS = [
   "zh": "开会时你想确认对方是否收到你昨天发的邮件。",
   "en": "Did you get a chance to look at my email?",
   "hint": "“get a chance to do”是委婉询问“有没有机会/来得及做”；用过去时 did 询问已发生的动作。"
+ },
+ {
+  "zh": "你要向客户道歉，因为货柜延误了两天，并说明新的到港日期。",
+  "en": "Sorry about the delay—your container should arrive by Friday.",
+  "hint": "道歉用 Sorry about + 名词；说明时间用 should arrive by + 日期，by 表示“不迟于”。"
+ },
+ {
+  "zh": "你在邮件里告诉供应商，报价单上的数量写错了，请他重发一份。",
+  "en": "Could you resend the quote? The quantity on it is wrong.",
+  "hint": "请求用 Could you + 动词原形，比 Would you please 更口语；resend 表示“重新发送”。"
+ },
+ {
+  "zh": "同事问你要不要一起订午饭，你说你很忙，让他帮你随便带一份。",
+  "en": "I'm swamped—just grab me anything, thanks.",
+  "hint": "swamped 是“忙得不可开交”的地道说法；grab 在口语里表示“随手买/带”。"
+ },
+ {
+  "zh": "你在留学生活中跟室友说，冰箱里的牛奶快过期了，让他先喝。",
+  "en": "The milk's about to expire—go ahead and drink it.",
+  "hint": "be about to 表示“即将”；go ahead and + 动词表示“尽管做”，语气友好。"
+ },
+ {
+  "zh": "你在仓库跟同事确认，这批货明天上午前能不能打包好。",
+  "en": "Can we get this batch packed by tomorrow morning?",
+  "hint": "get + 宾语 + 过去分词 表示“让某事被完成”；by tomorrow morning 表示“在明早之前”。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -20877,5 +20914,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "周末做饭",
   "text": "I decided to cook dinner for my family on Sunday. I started by chopping onions and garlic, which always makes me cry a little. Then I fried them in olive oil until the kitchen smelled wonderful. I added tomatoes, some herbs, and a splash of water, and let the sauce simmer for ten minutes. Meanwhile, I boiled the pasta and set the table. When everyone sat down, they said it was the best meal of the week. I just smiled and asked if anyone wanted seconds."
+ },
+ {
+  "theme": "早高峰地铁通勤",
+  "text": "The train was already packed when I stepped in, and I squeezed between two people holding coffee cups. A woman next to me was reading the news on her phone, and a student with a heavy backpack was nodding off against the door. At the third stop, the doors opened and a man rushed in just before they closed. Everyone shifted a little to make room, and someone smiled. I held the pole tight and counted the stops in my head. By the time I got off, the crowd felt less like a problem and more like a shared morning."
+ },
+ {
+  "theme": "周末在家做晚饭",
+  "text": "I decided to cook something simple for dinner, so I washed some vegetables and chopped them on the board. The oil was hot, and the garlic smelled great the moment it hit the pan. I added the vegetables and stirred them while the rice finished cooking. Then I tasted the sauce and realized it needed a little more salt. I took my time setting the table, and the whole kitchen felt warm and calm. When I finally sat down to eat, the meal tasted even better than I expected."
  }
 ];
