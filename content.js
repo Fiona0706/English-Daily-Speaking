@@ -5342,6 +5342,14 @@ var DAILY5_WORDS = [
   "example": "She randomly picked a movie to watch tonight.",
   "exampleZh": "她今晚随意挑了一部电影来看。",
   "pos": "副词"
+ },
+ {
+  "word": "make up one's mind",
+  "phonetic": "/meɪk ʌp wʌnz maɪnd/",
+  "zh": "下定决心；拿定主意",
+  "example": "She finally made up her mind to change jobs.",
+  "exampleZh": "她终于下定决心换工作。",
+  "pos": "习语"
  }
 ];
 var DAILY5_SENTENCES = [
@@ -9071,6 +9079,12 @@ var DAILY5_SENTENCES = [
   "zh": "听着不错，我同意。",
   "scene": "职场",
   "tag": "职场"
+ },
+ {
+  "en": "Let me double-check this for you.",
+  "zh": "我帮你再核对一下。",
+  "scene": "职场",
+  "tag": "核对确认"
  }
 ];
 var DAILY5_DIALOGUES = [
@@ -19012,6 +19026,26 @@ var DAILY5_PROMPTS = [
   "zh": "你在仓库跟同事确认，这批货明天上午前能不能打包好。",
   "en": "Can we get this batch packed by tomorrow morning?",
   "hint": "get + 宾语 + 过去分词 表示“让某事被完成”；by tomorrow morning 表示“在明早之前”。"
+ },
+ {
+  "zh": "供应商回复说交期要推迟两天，你想礼貌地让对方确认新的到货时间。",
+  "en": "Could you confirm the new delivery date in writing?",
+  "hint": "用 Could you 提出礼貌请求；in writing 表示“书面确认”，比 please confirm 更正式。"
+ },
+ {
+  "zh": "同事问你这批货为什么还没出运，你解释说是在等海关放行。",
+  "en": "We're still waiting for customs clearance on the shipment.",
+  "hint": "现在进行时表示当前持续的状态；customs clearance 是“海关放行”的固定搭配。"
+ },
+ {
+  "zh": "留学生活中，室友临时要用你的打印机，你想说用完记得把纸放回去。",
+  "en": "Just make sure you put the paper back when you're done.",
+  "hint": "make sure 后接句子；when you're done 是“用完以后”的常用口语表达。"
+ },
+ {
+  "zh": "老板让你跟进一个大客户的报价，你想确认回复的截止时间是今天还是明天。",
+  "en": "Do you need the quote sent out today or tomorrow?",
+  "hint": "Do you need + 宾语 + 过去分词（need the quote sent）表示“需要某物被……”，比 need you to send 更自然。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -20922,5 +20956,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "周末在家做晚饭",
   "text": "I decided to cook something simple for dinner, so I washed some vegetables and chopped them on the board. The oil was hot, and the garlic smelled great the moment it hit the pan. I added the vegetables and stirred them while the rice finished cooking. Then I tasted the sauce and realized it needed a little more salt. I took my time setting the table, and the whole kitchen felt warm and calm. When I finally sat down to eat, the meal tasted even better than I expected."
+ },
+ {
+  "theme": "早高峰通勤",
+  "text": "I left home a few minutes later than usual, so I was already in a hurry. The platform was packed, and the train took forever to arrive. When the doors finally opened, everyone pushed in at once. I squeezed in near the window and held on tight. Two stops later, a woman dropped her phone, and a stranger picked it up for her. That small kindness made me smile. By the time I got off, I felt much calmer than before."
+ },
+ {
+  "theme": "做晚饭",
+  "text": "I got home hungry, so I decided to cook something quick. I chopped some onions and tossed them into a hot pan. While they were sizzling, I boiled water for pasta. Then I opened the fridge and found half a tomato and a little cheese. Not a lot, but it was enough. I stirred everything together and added a pinch of salt. It smelled amazing, and honestly, it tasted even better than I expected."
  }
 ];
