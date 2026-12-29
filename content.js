@@ -5350,6 +5350,14 @@ var DAILY5_WORDS = [
   "example": "She finally made up her mind to change jobs.",
   "exampleZh": "她终于下定决心换工作。",
   "pos": "习语"
+ },
+ {
+  "word": "coffee",
+  "phonetic": "/ˈkɔːfi/",
+  "zh": "咖啡",
+  "example": "I need a cup of coffee before work.",
+  "exampleZh": "上班前我需要一杯咖啡。",
+  "pos": "名词"
  }
 ];
 var DAILY5_SENTENCES = [
@@ -9085,6 +9093,24 @@ var DAILY5_SENTENCES = [
   "zh": "我帮你再核对一下。",
   "scene": "职场",
   "tag": "核对确认"
+ },
+ {
+  "en": "I'm running a bit behind this morning.",
+  "zh": "我今天早上有点晚点了。",
+  "scene": "生活",
+  "tag": "日常"
+ },
+ {
+  "en": "Can you track this shipment for me?",
+  "zh": "你能帮我追踪一下这批货吗？",
+  "scene": "外贸物流",
+  "tag": "物流查询"
+ },
+ {
+  "en": "The package should arrive by Friday.",
+  "zh": "包裹应该在周五前到。",
+  "scene": "外贸物流",
+  "tag": "交货"
  }
 ];
 var DAILY5_DIALOGUES = [
@@ -19046,6 +19072,26 @@ var DAILY5_PROMPTS = [
   "zh": "老板让你跟进一个大客户的报价，你想确认回复的截止时间是今天还是明天。",
   "en": "Do you need the quote sent out today or tomorrow?",
   "hint": "Do you need + 宾语 + 过去分词（need the quote sent）表示“需要某物被……”，比 need you to send 更自然。"
+ },
+ {
+  "zh": "同事问你为什么这票货被海关扣了，你说是因为申报的品名和实际不符。",
+  "en": "Customs flagged the shipment because the declared description didn't match what we actually shipped.",
+  "hint": "flag 在这里是“标记/扣下待查”；declared description 是“申报品名”，match 后接名词或从句都行。"
+ },
+ {
+  "zh": "面试时对方问你有什么优势，你想说自己在处理紧急订单方面很有经验。",
+  "en": "I'm pretty good at handling rush orders under tight deadlines.",
+  "hint": "be good at doing sth；rush order 是“加急订单”，under a tight deadline 是“在紧迫期限下”，介词用 under。"
+ },
+ {
+  "zh": "你在跟供应商谈价，想说如果订货量增加，希望对方能给更好的价格。",
+  "en": "If we bump up the order volume, can you sharpen your price a little?",
+  "hint": "bump up 是“增加”的口语说法；sharpen the price 是“把价格压得更给力”，比 lower 更地道。"
+ },
+ {
+  "zh": "留学时室友忘了交水电费，你想提醒他这周内处理掉，语气别太硬。",
+  "en": "Could you take care of the utility bill by the end of this week?",
+  "hint": "take care of 在这里是“处理掉”；by the end of this week 表示“不迟于本周末”，用 by 不用 in。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -20964,5 +21010,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "做晚饭",
   "text": "I got home hungry, so I decided to cook something quick. I chopped some onions and tossed them into a hot pan. While they were sizzling, I boiled water for pasta. Then I opened the fridge and found half a tomato and a little cheese. Not a lot, but it was enough. I stirred everything together and added a pinch of salt. It smelled amazing, and honestly, it tasted even better than I expected."
+ },
+ {
+  "theme": "早晨通勤",
+  "text": "I usually leave home at seven thirty, just before the traffic gets bad. The bus stop is only a short walk from my building, so I never rush too much. This morning the bus was ten minutes late, and I started to worry about the meeting. Luckily, the driver took a different route and we made up the time. I got off two stops early and walked the rest of the way. By the time I reached the office, I was calm and even had time for coffee. Honestly, a little extra walking in the morning makes me feel ready for the day."
+ },
+ {
+  "theme": "做晚饭",
+  "text": "When I get home from work, the first thing I do is open the fridge. Tonight I found some chicken, half a cabbage, and a few tomatoes. I chopped everything quickly and heated the pan with a little oil. The chicken went in first, and the vegetables followed a few minutes later. While it was cooking, I set the table and washed the rice. The kitchen smelled great, and I felt proud of making a real meal. We ate together and talked about our day, which always makes dinner taste even better."
  }
 ];
