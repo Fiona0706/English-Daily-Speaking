@@ -5358,6 +5358,14 @@ var DAILY5_WORDS = [
   "example": "I need a cup of coffee before work.",
   "exampleZh": "上班前我需要一杯咖啡。",
   "pos": "名词"
+ },
+ {
+  "word": "feel like",
+  "phonetic": "/fiːl laɪk/",
+  "zh": "想要；感觉像",
+  "example": "I feel like ordering takeout tonight.",
+  "exampleZh": "我今晚想点外卖。",
+  "pos": "习语"
  }
 ];
 var DAILY5_SENTENCES = [
@@ -9111,6 +9119,24 @@ var DAILY5_SENTENCES = [
   "zh": "包裹应该在周五前到。",
   "scene": "外贸物流",
   "tag": "交货"
+ },
+ {
+  "en": "I'm totally down for that.",
+  "zh": "我完全同意。",
+  "scene": "社交",
+  "tag": "社交"
+ },
+ {
+  "en": "The shipment's running a day late.",
+  "zh": "这批货晚了一天。",
+  "scene": "外贸物流",
+  "tag": "外贸物流"
+ },
+ {
+  "en": "I'm running late, start without me.",
+  "zh": "我要迟到了，你们先开始吧。",
+  "scene": "生活",
+  "tag": "生活"
  }
 ];
 var DAILY5_DIALOGUES = [
@@ -19092,6 +19118,31 @@ var DAILY5_PROMPTS = [
   "zh": "留学时室友忘了交水电费，你想提醒他这周内处理掉，语气别太硬。",
   "en": "Could you take care of the utility bill by the end of this week?",
   "hint": "take care of 在这里是“处理掉”；by the end of this week 表示“不迟于本周末”，用 by 不用 in。"
+ },
+ {
+  "zh": "客户催货，你回复说货已经装柜，预计下周到港。",
+  "en": "The goods are already loaded and should arrive next week.",
+  "hint": "用一般现在时陈述已安排好的事实：be loaded 表示“已装柜”，should arrive 表预计。"
+ },
+ {
+  "zh": "同事问你为什么报价单还没发，你说正在等老板确认运费。",
+  "en": "I'm waiting for my boss to confirm the freight rate.",
+  "hint": "wait for sb. to do sth. 表示“等某人做某事”，confirm 后直接跟名词，不加 about。"
+ },
+ {
+  "zh": "物流货代提醒你文件上的收货人名称写错了，需要改正后重发。",
+  "en": "The consignee's name is wrong, so please correct and resend it.",
+  "hint": "用 so 连接前后因果；correct and resend 是祈使句的并列动词，共用宾语 it。"
+ },
+ {
+  "zh": "留学第一周，你在课上没听懂教授的要求，下课后去问同学。",
+  "en": "I didn't catch what the professor said, so I asked a classmate.",
+  "hint": "catch 口语里表示“听懂”；what 引导宾语从句，从句用陈述语序。"
+ },
+ {
+  "zh": "老板在会议上说这个订单利润太低，问大家能不能提高报价。",
+  "en": "The margin on this order is too thin—can we raise the price?",
+  "hint": "margin 指“利润率”；too thin 表示“太薄/太低”，raise the price 比 increase 更口语。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -21018,5 +21069,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "做晚饭",
   "text": "When I get home from work, the first thing I do is open the fridge. Tonight I found some chicken, half a cabbage, and a few tomatoes. I chopped everything quickly and heated the pan with a little oil. The chicken went in first, and the vegetables followed a few minutes later. While it was cooking, I set the table and washed the rice. The kitchen smelled great, and I felt proud of making a real meal. We ate together and talked about our day, which always makes dinner taste even better."
+ },
+ {
+  "theme": "早晨通勤",
+  "text": "The bus was late again, so I decided to walk. The air was cool and the streets were still quiet. I stopped at the corner shop and grabbed a coffee. By the time I reached the station, the crowd had grown. A man next to me was checking his watch every few seconds. I knew exactly how he felt. We both got on the same train and found a small space near the door. I put in my earbuds and let the day begin."
+ },
+ {
+  "theme": "在家做晚饭",
+  "text": "I got home later than planned, but I still wanted to cook something simple. I chopped some onions and garlic while the pan was heating up. The kitchen smelled great within a few minutes. I added tomatoes, salt, and a little pepper, then let it simmer. While it cooked, I set the table and washed the dishes I had used. My phone buzzed once, but I ignored it. When the food was ready, I sat down, took a deep breath, and finally relaxed."
  }
 ];
