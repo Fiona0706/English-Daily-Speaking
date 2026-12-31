@@ -5366,6 +5366,14 @@ var DAILY5_WORDS = [
   "example": "I feel like ordering takeout tonight.",
   "exampleZh": "我今晚想点外卖。",
   "pos": "习语"
+ },
+ {
+  "word": "renew",
+  "phonetic": "/rɪˈnuː/",
+  "zh": "续订；更新",
+  "example": "I need to renew my library card this week.",
+  "exampleZh": "我这周得续办一下借书证。",
+  "pos": "动词"
  }
 ];
 var DAILY5_SENTENCES = [
@@ -9137,6 +9145,18 @@ var DAILY5_SENTENCES = [
   "zh": "我要迟到了，你们先开始吧。",
   "scene": "生活",
   "tag": "生活"
+ },
+ {
+  "en": "Hey, long time no see! What's new?",
+  "zh": "嘿，好久不见！最近怎么样？",
+  "scene": "社交",
+  "tag": "朋友寒暄"
+ },
+ {
+  "en": "I'll shoot you an email after lunch.",
+  "zh": "我午饭后给你发封邮件。",
+  "scene": "职场",
+  "tag": "工作沟通"
  }
 ];
 var DAILY5_DIALOGUES = [
@@ -19143,6 +19163,26 @@ var DAILY5_PROMPTS = [
   "zh": "老板在会议上说这个订单利润太低，问大家能不能提高报价。",
   "en": "The margin on this order is too thin—can we raise the price?",
   "hint": "margin 指“利润率”；too thin 表示“太薄/太低”，raise the price 比 increase 更口语。"
+ },
+ {
+  "zh": "仓库说这批货少了两箱，你需要向同事确认是不是漏装了。",
+  "en": "Could you check if we missed two boxes?",
+  "hint": "missed 在这里是“漏掉、没装上”，用过去式因为装柜已完成。"
+ },
+ {
+  "zh": "开会时你想请对方把报价单再发一次，因为附件没打开。",
+  "en": "Could you resend the quote? The attachment wouldn't open.",
+  "hint": "wouldn't open 是口语里说“打不开”的地道说法，不用 can't。"
+ },
+ {
+  "zh": "你刚到国外读书，想跟室友说你的包裹放门口就行。",
+  "en": "Just leave my package by the door, thanks.",
+  "hint": "by the door 表示“在门边”，比 at the door 更自然随意。"
+ },
+ {
+  "zh": "同事问你能否推迟一天交货，你想说这会影响船期。",
+  "en": "That would push back the shipping schedule by a day.",
+  "hint": "push back 是“推迟”的常用搭配，by a day 表示推迟的幅度。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -21077,5 +21117,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "在家做晚饭",
   "text": "I got home later than planned, but I still wanted to cook something simple. I chopped some onions and garlic while the pan was heating up. The kitchen smelled great within a few minutes. I added tomatoes, salt, and a little pepper, then let it simmer. While it cooked, I set the table and washed the dishes I had used. My phone buzzed once, but I ignored it. When the food was ready, I sat down, took a deep breath, and finally relaxed."
+ },
+ {
+  "theme": "地铁通勤",
+  "text": "I usually leave home at seven fifteen because the subway is much less crowded at that time. This morning, though, I was a little late, so I had to squeeze into a packed car. A woman next to me dropped her earbud, and I helped her find it on the floor. She smiled and said thank you, which made me feel good. When I got off at the central station, I noticed the sky had cleared up. I grabbed a coffee from the little shop near the exit and walked the last few minutes to the office. It was a small start, but the day felt fine."
+ },
+ {
+  "theme": "做晚饭",
+  "text": "Every Thursday I cook dinner for my roommate and me. I start by chopping some onions and garlic while the pan heats up. Then I add tomatoes and let them cook down slowly until the sauce gets thick. While that is happening, I boil water for the pasta and set the table. My roommate usually comes home when the kitchen already smells amazing. We eat at the small table by the window and talk about our week. After dinner, one of us washes the dishes and the other one puts them away. It is a simple routine, but we both look forward to it."
  }
 ];
