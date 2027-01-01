@@ -5374,6 +5374,30 @@ var DAILY5_WORDS = [
   "example": "I need to renew my library card this week.",
   "exampleZh": "我这周得续办一下借书证。",
   "pos": "动词"
+ },
+ {
+  "word": "cranky",
+  "phonetic": "/ˈkræŋki/",
+  "zh": "易怒的；情绪差的",
+  "example": "He gets cranky when he hasn't eaten.",
+  "exampleZh": "他没吃东西的时候会变得易怒。",
+  "pos": "形容词"
+ },
+ {
+  "word": "head out",
+  "phonetic": "/ˌhed ˈaʊt/",
+  "zh": "出发；动身",
+  "example": "We should head out now to beat the traffic.",
+  "exampleZh": "我们应该现在出发以避开交通高峰。",
+  "pos": "短语动词"
+ },
+ {
+  "word": "hit the hay",
+  "phonetic": "/ˌhɪt ðə ˈheɪ/",
+  "zh": "上床睡觉",
+  "example": "I'm so tired, I'm going to hit the hay.",
+  "exampleZh": "我太累了，我要去睡觉了。",
+  "pos": "习语"
  }
 ];
 var DAILY5_SENTENCES = [
@@ -9157,6 +9181,24 @@ var DAILY5_SENTENCES = [
   "zh": "我午饭后给你发封邮件。",
   "scene": "职场",
   "tag": "工作沟通"
+ },
+ {
+  "en": "Let's touch base later this week.",
+  "zh": "我们这周晚些时候再联系。",
+  "scene": "职场",
+  "tag": "职场"
+ },
+ {
+  "en": "That's a solid plan, count me in.",
+  "zh": "这计划靠谱，算我一个。",
+  "scene": "社交",
+  "tag": "社交"
+ },
+ {
+  "en": "The parcel got held up at customs.",
+  "zh": "包裹在海关被卡住了。",
+  "scene": "外贸物流",
+  "tag": "外贸物流"
  }
 ];
 var DAILY5_DIALOGUES = [
@@ -19183,6 +19225,31 @@ var DAILY5_PROMPTS = [
   "zh": "同事问你能否推迟一天交货，你想说这会影响船期。",
   "en": "That would push back the shipping schedule by a day.",
   "hint": "push back 是“推迟”的常用搭配，by a day 表示推迟的幅度。"
+ },
+ {
+  "zh": "客户催问货为什么还没到，你准备这样回复",
+  "en": "Your shipment is still in transit, due to arrive Friday.",
+  "hint": "in transit 表示“在运输途中”，due to arrive 后直接跟时间，不用加介词。"
+ },
+ {
+  "zh": "同事临时请假，你想说自己可以帮忙顶班",
+  "en": "No worries, I can cover for you tomorrow.",
+  "hint": "cover for sb 意为“替某人顶班/代劳”，口语中常与 No worries 连用。"
+ },
+ {
+  "zh": "留学生活中，你想问房东能不能晚几天交房租",
+  "en": "Would it be okay to pay rent a few days late?",
+  "hint": "用 Would it be okay to... 礼貌请求，a few days late 表示“晚几天”。"
+ },
+ {
+  "zh": "给供应商发邮件，说明报价单里有几处需要修改",
+  "en": "Could you fix a couple of things on the quote?",
+  "hint": "a couple of things 是口语化的“几处”，on the quote 指“在报价单上”。"
+ },
+ {
+  "zh": "和同学讨论小组作业，你提议今晚先碰个面",
+  "en": "Let's meet up tonight and go over the details.",
+  "hint": "meet up 是口语“碰面”，go over 意为“过一遍、核对”。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -21125,5 +21192,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "做晚饭",
   "text": "Every Thursday I cook dinner for my roommate and me. I start by chopping some onions and garlic while the pan heats up. Then I add tomatoes and let them cook down slowly until the sauce gets thick. While that is happening, I boil water for the pasta and set the table. My roommate usually comes home when the kitchen already smells amazing. We eat at the small table by the window and talk about our week. After dinner, one of us washes the dishes and the other one puts them away. It is a simple routine, but we both look forward to it."
+ },
+ {
+  "theme": "早晨通勤",
+  "text": "I usually leave home at seven thirty, and I always take the same route to the station. The bus is often crowded, so I stand near the door and listen to a podcast. On the train, I try to read a few pages of my book, though the announcement every two minutes makes it hard to focus. When the doors open at Central Station, I step out and walk quickly toward the exit. The coffee shop outside is already busy, and the smell of fresh bread follows me down the street. By the time I reach the office, I feel awake and ready for the day."
+ },
+ {
+  "theme": "做晚饭",
+  "text": "When I get home, the first thing I do is open the fridge and see what I can use up. Tonight there is half an onion, some carrots, and a little bit of chicken left from yesterday. I chop everything on the board while the pan heats up on the stove. The oil starts to sizzle, so I add the onion and stir it until it turns soft and golden. Then in go the carrots and the chicken, with a pinch of salt and some pepper. While it cooks, I boil a pot of water for the rice and set the table. In twenty minutes, dinner is ready and the kitchen smells wonderful."
  }
 ];
