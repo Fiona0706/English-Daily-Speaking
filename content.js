@@ -9199,6 +9199,24 @@ var DAILY5_SENTENCES = [
   "zh": "包裹在海关被卡住了。",
   "scene": "外贸物流",
   "tag": "外贸物流"
+ },
+ {
+  "en": "The shipment got held up at customs.",
+  "zh": "这批货在海关被扣了。",
+  "scene": "外贸物流",
+  "tag": "外贸物流"
+ },
+ {
+  "en": "Can we push the meeting to Thursday?",
+  "zh": "我们能把会议推迟到周四吗？",
+  "scene": "职场",
+  "tag": "职场"
+ },
+ {
+  "en": "I'm swamped—can you take this one?",
+  "zh": "我忙不过来了，这个你能接吗？",
+  "scene": "职场",
+  "tag": "职场"
  }
 ];
 var DAILY5_DIALOGUES = [
@@ -19250,6 +19268,26 @@ var DAILY5_PROMPTS = [
   "zh": "和同学讨论小组作业，你提议今晚先碰个面",
   "en": "Let's meet up tonight and go over the details.",
   "hint": "meet up 是口语“碰面”，go over 意为“过一遍、核对”。"
+ },
+ {
+  "zh": "老板临时让你明天早上之前把报价单发给客户，你想确认一下截止时间，问同事该怎么表达。",
+  "en": "Could you confirm the deadline for the quotation?",
+  "hint": "confirm 后接名词作宾语；deadline for sth 表示“某事的截止时间”；用 Could you... 比 Can you... 更礼貌。"
+ },
+ {
+  "zh": "货代告诉你集装箱因为港口拥堵要延误一周，你想让对方提供最新船期，问该怎么开口。",
+  "en": "Could you send me the updated sailing schedule?",
+  "hint": "updated 作形容词“更新后的”；sailing schedule 是“船期”的固定说法；send sb sth 双宾语结构。"
+ },
+ {
+  "zh": "你刚到国外留学，室友问你为什么选这个专业，你想说自己其实更喜欢另一门课。",
+  "en": "To be honest, I'm more into another course.",
+  "hint": "To be honest 是口语插入语，放句首；be into sth 表示“对……感兴趣/喜欢”，比 like 更口语。"
+ },
+ {
+  "zh": "开视频会议时网络突然卡了，你想请对方重复刚才的话，练习地道说法。",
+  "en": "Sorry, my connection froze—could you say that again?",
+  "hint": "freeze 过去式 froze，口语常说 my connection froze；破折号连接补充说明；Could you say that again? 是请求重复的常用句。"
  }
 ];
 var SHADOW_PASSAGES = [
@@ -21200,5 +21238,13 @@ var SHADOW_PASSAGES = [
  {
   "theme": "做晚饭",
   "text": "When I get home, the first thing I do is open the fridge and see what I can use up. Tonight there is half an onion, some carrots, and a little bit of chicken left from yesterday. I chop everything on the board while the pan heats up on the stove. The oil starts to sizzle, so I add the onion and stir it until it turns soft and golden. Then in go the carrots and the chicken, with a pinch of salt and some pepper. While it cooks, I boil a pot of water for the rice and set the table. In twenty minutes, dinner is ready and the kitchen smells wonderful."
+ },
+ {
+  "theme": "早高峰地铁通勤",
+  "text": "The train pulled in just as I reached the platform, and I squeezed in through the closing doors. A man beside me kept checking his watch, and a woman near the window was typing on her phone. At the third stop, the doors opened and a crowd pushed in, so I stepped back to make room. When my stop finally came, I had to say excuse me twice before people moved aside. I climbed the escalator, walked out into the cold air, and kept moving. My office was only five minutes away, but the day had already begun."
+ },
+ {
+  "theme": "在家做晚饭",
+  "text": "I got home late, so I decided to keep dinner simple. I chopped an onion, threw it in the pan, and let it soften while I washed some tomatoes. The oil was too hot at first, and a few pieces stuck to the bottom. I turned the heat down, added the tomatoes, and stirred everything slowly. While the sauce bubbled, I boiled a pot of water and dropped in the pasta. Ten minutes later, I tasted it, added a pinch of salt, and set the table. Dinner wasn't fancy, but it was warm."
  }
 ];
